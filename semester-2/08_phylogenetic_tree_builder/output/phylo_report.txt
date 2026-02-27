@@ -1,0 +1,108 @@
+======================================================================
+           PHYLOGENETIC TREE BUILDER
+======================================================================
+
+Reading sequences from: sequences.fasta
+  Found 8 sequences:
+    Human_HBA (142 residues)
+    Mouse_HBA (142 residues)
+    Rat_HBA (142 residues)
+    Chicken_HBA (142 residues)
+    Frog_HBA (145 residues)
+    Fish_HBA (143 residues)
+    Shark_HBA (142 residues)
+    Lamprey_HGB (145 residues)
+
+----------------------------------------------------------------------
+  PAIRWISE DISTANCE MATRIX (p-distance)
+----------------------------------------------------------------------
+
+               Human_HBA    Mouse_HBA      Rat_HBA  Chicken_HBA     Frog_HBA     Fish_HBA    Shark_HBA  Lamprey_HGB
+Human_HBA         0.0000       0.1338       0.1197       0.2887       0.7958       0.8099       0.3521       0.9507
+Mouse_HBA         0.1338       0.0000       0.0563       0.2817       0.8099       0.8169       0.3732       0.9577
+Rat_HBA           0.1197       0.0563       0.0000       0.2817       0.8099       0.8099       0.3662       0.9718
+Chicken_HBA       0.2887       0.2817       0.2817       0.0000       0.7958       0.7887       0.4085       0.9789
+Frog_HBA          0.7958       0.8099       0.8099       0.7958       0.0000       0.6503       0.7465       0.9310
+Fish_HBA          0.8099       0.8169       0.8099       0.7887       0.6503       0.0000       0.7746       0.9720
+Shark_HBA         0.3521       0.3732       0.3662       0.4085       0.7465       0.7746       0.0000       0.9718
+Lamprey_HGB       0.9507       0.9577       0.9718       0.9789       0.9310       0.9720       0.9718       0.0000
+
+----------------------------------------------------------------------
+  UPGMA TREE
+----------------------------------------------------------------------
+
+Newick format:
+  (((((Human_HBA:0.0634,(Mouse_HBA:0.0282,Rat_HBA:0.0282):0.0352):0.0786,Chicken_HBA:0.1420):0.0455,Shark_HBA:0.1875):0.2104,(Frog_HBA:0.3252,Fish_HBA:0.3252):0.0727):0.0831,Lamprey_HGB:0.4810);
+
+ASCII visualization:
+┬
+  ├─┬  [0.0831]
+  │ ├─┬  [0.2104]
+  │ │   ├─┬  [0.0455]
+  │ │   │   ├─┬  [0.0786]
+  │ │   │   │   ├── Human_HBA  [0.0634]
+  │ │   │   │   └─┬  [0.0352]
+  │ │   │   │       ├── Mouse_HBA  [0.0282]
+  │ │   │   │       └── Rat_HBA  [0.0282]
+  │ │   │   └── Chicken_HBA  [0.1420]
+  │ │   └── Shark_HBA  [0.1875]
+  │ └─┬  [0.0727]
+  │     ├── Frog_HBA  [0.3252]
+  │     └── Fish_HBA  [0.3252]
+  └── Lamprey_HGB  [0.4810]
+
+----------------------------------------------------------------------
+  NEIGHBOR-JOINING TREE
+----------------------------------------------------------------------
+
+Newick format:
+  ((Mouse_HBA:0.0318,Rat_HBA:0.0245),(Human_HBA:0.0615,(Chicken_HBA:0.1535,(Shark_HBA:0.1783,(Lamprey_HGB:0.5610,(Frog_HBA:0.3182,Fish_HBA:0.3321):0.0654):0.2122):0.0604):0.0666):0.0371);
+
+ASCII visualization:
+┬
+  ├─┬
+  │ ├── Mouse_HBA  [0.0318]
+  │ └── Rat_HBA  [0.0245]
+  └─┬  [0.0371]
+    ├── Human_HBA  [0.0615]
+    └─┬  [0.0666]
+        ├── Chicken_HBA  [0.1535]
+        └─┬  [0.0604]
+            ├── Shark_HBA  [0.1783]
+            └─┬  [0.2122]
+                ├── Lamprey_HGB  [0.5610]
+                └─┬  [0.0654]
+                    ├── Frog_HBA  [0.3182]
+                    └── Fish_HBA  [0.3321]
+
+----------------------------------------------------------------------
+  TREE COMPARISON: UPGMA vs NEIGHBOR-JOINING
+----------------------------------------------------------------------
+
+  Total UPGMA bipartitions:   5
+  Total NJ bipartitions:      5
+  Shared bipartitions:        4
+
+  Shared groupings (both methods agree):
+    (Chicken_HBA, Human_HBA, Mouse_HBA, Rat_HBA, Shark_HBA)
+    (Chicken_HBA, Fish_HBA, Frog_HBA, Lamprey_HGB, Shark_HBA)
+    (Chicken_HBA, Fish_HBA, Frog_HBA, Human_HBA, Lamprey_HGB, Shark_HBA)
+    (Chicken_HBA, Human_HBA, Lamprey_HGB, Mouse_HBA, Rat_HBA, Shark_HBA)
+
+  Groupings unique to UPGMA:
+    (Fish_HBA, Frog_HBA, Lamprey_HGB, Shark_HBA)
+
+  Groupings unique to NJ:
+    (Chicken_HBA, Human_HBA, Mouse_HBA, Rat_HBA)
+
+  Key differences:
+  - UPGMA assumes a molecular clock (constant evolution rate).
+    This produces an ultrametric tree (all tips equidistant from root).
+  - Neighbor-Joining does NOT assume a molecular clock.
+    Branch lengths can vary freely, better reflecting real evolution.
+  - When evolution rates differ across lineages, NJ is generally
+    more accurate than UPGMA.
+
+======================================================================
+  END OF ANALYSIS
+======================================================================

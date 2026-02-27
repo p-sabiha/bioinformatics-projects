@@ -1,0 +1,150 @@
+======================================================================
+              BLAST RESULT ANALYSIS REPORT
+======================================================================
+
+  Input file:          blast_results.tsv
+  E-value threshold:   1.00e-05
+  Identity threshold:  0.0%
+  Date:                2026-02-27
+
+----------------------------------------------------------------------
+  SUMMARY STATISTICS
+----------------------------------------------------------------------
+
+  Total hits parsed:            51
+  Hits passing filters:         48
+  Unique query sequences:       8
+  Unique subject sequences:     48
+
+  Percent Identity:
+    Mean:       75.90%
+    Median:     82.30%
+    Min:        28.40%
+    Max:       100.00%
+
+  Bit Score:
+    Mean:         807.5
+    Median:       541.6
+    Min:           95.2
+    Max:         3520.0
+
+  Alignment Length:
+    Mean:         579.1
+    Median:       391.5
+    Min:            105
+    Max:           1863
+
+----------------------------------------------------------------------
+  E-VALUE DISTRIBUTION
+----------------------------------------------------------------------
+
+    = 0 (perfect)         14  ##############
+    < 1e-100              10  ##########
+    < 1e-50               16  ################
+    < 1e-10                7  #######
+    < 1e-05                1  #
+    < 0.01                 0  
+    >= 0.01                0  
+
+----------------------------------------------------------------------
+  PERCENT IDENTITY DISTRIBUTION
+----------------------------------------------------------------------
+
+    95-100%       13  #############
+    80-95%        13  #############
+    60-80%         9  #########
+    40-60%        11  ###########
+    < 40%          2  ##
+
+----------------------------------------------------------------------
+  BEST HIT PER QUERY SEQUENCE
+----------------------------------------------------------------------
+
+    seq1      ->  sp|P04637|P53_HUMAN                  Identity:  99.1%  E-value: 0.0e+00  Score: 1205.0
+    seq2      ->  sp|P38398|BRCA1_HUMAN                Identity:  98.5%  E-value: 0.0e+00  Score: 3520.0
+    seq3      ->  sp|P00533|EGFR_HUMAN                 Identity: 100.0%  E-value: 0.0e+00  Score: 2480.0
+    seq4      ->  sp|P01308|INS_HUMAN                  Identity:  97.3%  E-value: 8.5e-75  Score: 450.2
+    seq5      ->  sp|P69905|HBA_HUMAN                  Identity: 100.0%  E-value: 2.3e-100  Score: 520.0
+    seq6      ->  sp|P0DP23|CALM1_HUMAN                Identity: 100.0%  E-value: 3.2e-108  Score: 545.0
+    seq7      ->  sp|P10275|ANDR_HUMAN                 Identity:  96.8%  E-value: 0.0e+00  Score: 1780.0
+    seq8      ->  sp|P02768|ALBU_HUMAN                 Identity: 100.0%  E-value: 0.0e+00  Score: 1250.0
+
+----------------------------------------------------------------------
+  DETAILED RESULTS BY QUERY
+----------------------------------------------------------------------
+
+  Query: seq1 (6 hits)
+  ──────────────────────────────────────────────────────────────────
+      1. sp|P04637|P53_HUMAN                  Id:  99.1%  E:    0.0e+00  Score:   1205.0  Len: 393
+      2. sp|P10361|P53_RAT                    Id:  85.7%  E:   3.2e-145  Score:    890.5  Len: 393
+      3. sp|P02340|P53_MOUSE                  Id:  84.2%  E:   1.8e-140  Score:    865.2  Len: 393
+      4. sp|O09185|P53_CRIGR                  Id:  82.1%  E:   4.5e-130  Score:    810.3  Len: 390
+      5. sp|P41685|P53_XENLA                  Id:  52.3%  E:    2.1e-55  Score:    425.7  Len: 380
+      6. sp|Q9W678|P53_DANRE                  Id:  45.3%  E:    8.7e-32  Score:    280.1  Len: 370
+
+  Query: seq2 (5 hits)
+  ──────────────────────────────────────────────────────────────────
+      1. sp|P38398|BRCA1_HUMAN                Id:  98.5%  E:    0.0e+00  Score:   3520.0  Len: 1863
+      2. sp|P48754|BRCA1_MOUSE                Id:  72.4%  E:    0.0e+00  Score:   2105.3  Len: 1812
+      3. sp|O18737|BRCA1_CANFA                Id:  68.9%  E:    0.0e+00  Score:   1890.6  Len: 1790
+      4. sp|Q28ID2|BRCA1_XENTR                Id:  42.1%  E:    3.4e-88  Score:    620.4  Len: 1650
+      5. sp|A0A2K6DIB1|BRCA1_DANRE            Id:  38.5%  E:    7.8e-52  Score:    410.2  Len: 1580
+
+  Query: seq3 (5 hits)
+  ──────────────────────────────────────────────────────────────────
+      1. sp|P00533|EGFR_HUMAN                 Id: 100.0%  E:    0.0e+00  Score:   2480.0  Len: 1210
+      2. sp|Q01279|EGFR_MOUSE                 Id:  88.3%  E:    0.0e+00  Score:   1950.5  Len: 1210
+      3. sp|P0CY46|EGFR_RAT                   Id:  87.5%  E:    0.0e+00  Score:   1920.3  Len: 1210
+      4. sp|Q90271|EGFR_CHICK                 Id:  62.8%  E:   2.5e-120  Score:    750.8  Len: 1180
+      5. sp|P18065|IGFR2_HUMAN                Id:  28.4%  E:    1.2e-08  Score:     95.2  Len: 320
+
+  Query: seq4 (7 hits)
+  ──────────────────────────────────────────────────────────────────
+      1. sp|P01308|INS_HUMAN                  Id:  97.3%  E:    8.5e-75  Score:    450.2  Len: 110
+      2. sp|P01326|INS_PIG                    Id:  89.1%  E:    2.1e-65  Score:    395.8  Len: 110
+      3. sp|P01322|INS_BOVIN                  Id:  88.2%  E:    1.8e-64  Score:    390.2  Len: 110
+      4. sp|P01325|INS_MOUSE                  Id:  85.5%  E:    4.3e-60  Score:    370.5  Len: 110
+      5. sp|P30406|INS_CHICK                  Id:  65.5%  E:    9.2e-35  Score:    245.6  Len: 110
+      6. sp|P12706|INS_XENLA                  Id:  55.2%  E:    3.4e-22  Score:    175.3  Len: 105
+      7. sp|P01316|INS_DANRE                  Id:  48.6%  E:    7.8e-15  Score:    130.8  Len: 105
+
+  Query: seq5 (5 hits)
+  ──────────────────────────────────────────────────────────────────
+      1. sp|P69905|HBA_HUMAN                  Id: 100.0%  E:   2.3e-100  Score:    520.0  Len: 142
+      2. sp|P01942|HBA_MOUSE                  Id:  87.3%  E:    5.6e-85  Score:    440.5  Len: 142
+      3. sp|P01958|HBA_CHICK                  Id:  72.5%  E:    1.2e-62  Score:    340.2  Len: 142
+      4. sp|P83270|HBA_XENLA                  Id:  62.0%  E:    8.9e-45  Score:    260.8  Len: 142
+      5. sp|Q90487|HBA_DANRE                  Id:  50.7%  E:    3.4e-28  Score:    185.3  Len: 142
+
+  Query: seq6 (8 hits)
+  ──────────────────────────────────────────────────────────────────
+      1. sp|P0DP23|CALM1_HUMAN                Id: 100.0%  E:   3.2e-108  Score:    545.0  Len: 149
+      2. sp|P0DP25|CALM2_HUMAN                Id: 100.0%  E:   3.2e-108  Score:    545.0  Len: 149
+      3. sp|P0DP27|CALM3_HUMAN                Id: 100.0%  E:   3.2e-108  Score:    545.0  Len: 149
+      4. sp|P62204|CALM_MOUSE                 Id:  99.3%  E:   8.5e-107  Score:    538.2  Len: 149
+      5. sp|P62160|CALM_BOVIN                 Id:  98.7%  E:   2.1e-106  Score:    535.0  Len: 149
+      6. sp|P02593|CALM_CHICK                 Id:  97.3%  E:   1.5e-104  Score:    525.8  Len: 149
+      7. sp|P05932|CALM_XENLA                 Id:  92.6%  E:    4.8e-95  Score:    485.3  Len: 149
+      8. sp|Q6PI52|CALM_DANRE                 Id:  90.6%  E:    2.3e-92  Score:    472.1  Len: 149
+
+  Query: seq7 (6 hits)
+  ──────────────────────────────────────────────────────────────────
+      1. sp|P10275|ANDR_HUMAN                 Id:  96.8%  E:    0.0e+00  Score:   1780.0  Len: 919
+      2. sp|P19091|ANDR_RAT                   Id:  82.5%  E:    0.0e+00  Score:   1320.5  Len: 919
+      3. sp|Q8TCU5|ANDR_MOUSE                 Id:  81.2%  E:    0.0e+00  Score:   1285.3  Len: 919
+      4. sp|P15207|ANDR_CHICK                 Id:  58.3%  E:    5.6e-95  Score:    620.8  Len: 900
+      5. sp|Q91428|ANDR_XENLA                 Id:  48.7%  E:    3.2e-55  Score:    380.5  Len: 880
+      6. sp|Q9DGL2|ANDR_DANRE                 Id:  42.1%  E:    8.9e-38  Score:    290.2  Len: 850
+
+  Query: seq8 (6 hits)
+  ──────────────────────────────────────────────────────────────────
+      1. sp|P02768|ALBU_HUMAN                 Id: 100.0%  E:    0.0e+00  Score:   1250.0  Len: 609
+      2. sp|P02769|ALBU_BOVIN                 Id:  76.1%  E:    0.0e+00  Score:    870.3  Len: 609
+      3. sp|P07724|ALBU_MOUSE                 Id:  75.2%  E:    0.0e+00  Score:    850.5  Len: 609
+      4. sp|P19121|ALBU_RAT                   Id:  74.5%  E:    0.0e+00  Score:    840.2  Len: 609
+      5. sp|P49064|ALBU_CHICK                 Id:  48.8%  E:    1.5e-85  Score:    560.8  Len: 590
+      6. sp|Q28522|ALBU_XENLA                 Id:  42.3%  E:    4.2e-55  Score:    395.2  Len: 580
+
+======================================================================
+  END OF REPORT
+======================================================================

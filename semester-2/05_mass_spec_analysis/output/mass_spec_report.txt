@@ -1,0 +1,154 @@
+======================================================================
+     MASS SPECTROMETRY - PEPTIDE MASS FINGERPRINTING REPORT
+======================================================================
+
+Spectrum file : spectrum.csv
+Protein file  : protein_sequence.txt
+
+--- Spectrum Summary ---
+  Total data points     : 82
+  Significant peaks     : 34
+  m/z range             : 200.10 - 2100.30 Da
+  Max intensity         : 1100
+
+--- Significant Peaks ---
+         m/z   Intensity
+  ----------  ----------
+      200.10         120
+      300.18         350
+      310.20         110
+      400.25         150
+      421.23         180
+      480.26         520
+      545.29         820
+      560.40         130
+      580.32         650
+      620.78         110
+      650.44         780
+      720.55         115
+      741.40         920
+      770.65         130
+      860.33         870
+      900.55         750
+      960.45         115
+     1000.55         680
+     1040.62         120
+     1060.45         950
+     1149.60         890
+     1250.30         110
+     1283.68        1050
+     1340.55         130
+     1399.72         980
+     1480.60         920
+     1580.65         110
+     1620.20         130
+     1640.50        1100
+     1750.60         110
+     1800.50         950
+     1900.55         110
+     1960.65         830
+     2100.30         880
+
+--- Protein Information ---
+  Header: sp|P02769|ALBU_BOVIN Serum albumin (Fragment) - Bos taurus (Bovine)
+  Length: 251 amino acids
+  Molecular weight: 29078.46 Da (29.08 kDa)
+
+--- Tryptic Digest Results (64 peptides) ---
+    #  Sequence                             Mass (Da)  Start   End
+  ---  ----------------------------------- ----------  ----- -----
+    1  ADEK                                  461.2122    152   155
+    2  LSQK                                  474.2802    242   245
+    3  GVFR                                  477.2700     20    23
+    4  DTHK                                  499.2391     25    28
+    5  FGER                                  507.2441    229   232
+    6  FWGK                                  536.2747    157   160
+    7  VASLR                                 544.3333    101   105
+    8  QRLR                                  571.3554    219   222
+    9  ADEKK                                 589.3071    152   156
+   10  GVFRR                                 633.3711     20    24
+   11  IETMR                                 648.3265    205   209
+   12  CASIQK                                648.3265    223   228
+   13  RDTHK                                 655.3402     24    28
+   14  QEPER                                 657.3082    118   122
+   15  KFWGK                                 664.3697    156   160
+   16  AWSVAR                                688.3656    236   241
+   17  GACLLPK                               700.3942    198   204
+   18  VLASSAR                               702.4024    212   218
+   19  SEIAHR                                711.3664     29    34
+   20  FPKAEF                                737.3748    246   251
+   21  FGERALK                               819.4603    229   235
+   22  LSQKFPK                               846.4963    242   248
+   23  DDSPDLPK                              885.4080    131   138
+   24  IETMREK                               905.4640    205   211
+   25  LRCASIQK                              917.5117    221   228
+   26  YLYEIAR                               926.4861    161   167
+   27  EKVLASSAR                             959.5400    210   218
+   28  DLGEEHFK                              973.4505     37    44
+   29  NECFLSHK                              976.4436    123   130
+   30  SEIAHRFK                              986.5297     29    36
+   31  VLASSARQR                             986.5621    212   220
+   32  ALKAWSVAR                            1000.5818    233   241
+   33  YLYEIARR                             1082.5873    161   168
+   34  CASIQKFGER                           1137.5601    223   232
+   35  AWSVARLSQK                           1144.6353    236   245
+   36  LVNELTEFAK                           1162.6234     66    75
+   37  DTHKSEIAHR                           1192.5949     25    34
+   38  FKDLGEEHFK                           1248.6138     35    44
+   39  GACLLPKIETMR                         1330.7101    198   209
+   40  TCVADESHAGCEK                        1348.5387     76    88
+   41  SLHTLFGDELCK                         1361.6649     89   100
+   42  ETYGDMADCCEK                         1363.4730    106   117
+   43  FWGKYLYEIAR                          1444.7503    157   167
+   44  LKPDPNTLCDEFK                        1518.7388    139   151
+   45  QEPERNECFLSHK                        1615.7413    118   130
+   46  YNGVFQECCQAEDK                       1632.6548    184   197
+   47  NECFLSHKDDSPDLPK                     1843.8410    123   138
+   48  HPYFYAPELLYYANK                      1887.9195    169   183
+   49  SLHTLFGDELCKVASLR                    1887.9876     89   105
+   50  VASLRETYGDMADCCEK                    1889.7958    101   117
+   51  LKPDPNTLCDEFKADEK                    1961.9404    139   155
+   52  WVTFISLLLLFSSAYSR                    2002.0928      3    19
+   53  ETYGDMADCCEKQEPER                    2002.7707    106   122
+   54  RHPYFYAPELLYYANK                     2044.0206    168   183
+   55  MKWVTFISLLLLFSSAYSR                  2261.2282      1    19
+   56  YNGVFQECCQAEDKGACLLPK                2315.0384    184   204
+   57  DDSPDLPKLKPDPNTLCDEFK                2386.1362    131   151
+   58  GLVLIAFSQYLQQCPFDEHVK                2434.2355     45    65
+   59  WVTFISLLLLFSSAYSRGVFR                2461.3521      3    23
+   60  LVNELTEFAKTCVADESHAGCEK              2493.1515     66    88
+   61  TCVADESHAGCEKSLHTLFGDELCK            2692.1931     76   100
+   62  DLGEEHFKGLVLIAFSQYLQQCPFDEHVK        3389.6754     37    65
+   63  HPYFYAPELLYYANKYNGVFQECCQAEDK        3502.5638    169   197
+   64  GLVLIAFSQYLQQCPFDEHVKLVNELTEFAK      3578.8483     45    75
+
+--- Matched Peptides (3 matches) ---
+     Exp m/z   Theo Mass     Error  Peptide Sequence                   
+  ----------  ----------  --------  -----------------------------------
+      545.29    544.3333    0.9567  VASLR                              
+      960.45    959.5400    0.9100  EKVLASSAR                          
+     1000.55   1000.5818    0.0318  ALKAWSVAR                          
+
+--- Sequence Coverage ---
+  Coverage: 9.2%
+  Matched residues: 23/251
+
+  Sequence and coverage map:
+     1  MKWVTFISLL LLFSSAYSRG VFRRDTHKSE IAHRFKDLGE EHFKGLVLIA FSQYLQQCPF
+        ---------- ---------- ---------- ---------- ---------- ----------
+
+    61  DEHVKLVNEL TEFAKTCVAD ESHAGCEKSL HTLFGDELCK VASLRETYGD MADCCEKQEP
+        ---------- ---------- ---------- ---------- #####----- ----------
+
+   121  ERNECFLSHK DDSPDLPKLK PDPNTLCDEF KADEKKFWGK YLYEIARRHP YFYAPELLYY
+        ---------- ---------- ---------- ---------- ---------- ----------
+
+   181  ANKYNGVFQE CCQAEDKGAC LLPKIETMRE KVLASSARQR LRCASIQKFG ERALKAWSVA
+        ---------- ---------- ---------# ########-- ---------- --########
+
+   241  RLSQKFPKAE F
+        #--------- -
+
+======================================================================
+  End of Report
+======================================================================

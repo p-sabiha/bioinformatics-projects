@@ -1,0 +1,56 @@
+============================================================
+  RNA-Seq Differential Expression Analysis Report
+============================================================
+
+ANALYSIS PARAMETERS
+  Fold-change threshold : |log2FC| > 1.0
+  P-value threshold     : adjusted p < 0.05
+  Correction method     : Benjamini-Hochberg FDR
+
+------------------------------------------------------------
+SUMMARY
+------------------------------------------------------------
+  Total genes analyzed            : 30
+  Significantly differentially expressed : 21
+    Up-regulated   (Treatment > Control) : 15
+    Down-regulated (Treatment < Control) : 6
+  Not significant                        : 9
+
+------------------------------------------------------------
+TOP UP-REGULATED GENES
+------------------------------------------------------------
+  Gene             log2FC    Adj. p-value    Mean Ctrl   Mean Treat
+  TNF               2.378      8.6025e-07        100.0        520.0
+  VEGFA             2.372      7.2200e-07        150.0        776.7
+  IL6               2.358      6.7749e-06         80.0        410.0
+  MYC               2.089      2.3116e-07        300.0       1276.7
+  BRCA1             1.832      5.0440e-07        250.0        890.0
+  WNT1              1.784      7.2200e-07        180.0        620.0
+  EGFR              1.728      3.6037e-07        500.0       1656.7
+  ERBB2             1.714      9.6123e-07        320.0       1050.0
+  HIF1A             1.526      5.8679e-07        250.0        720.0
+  BAX               1.502      3.6037e-07        300.0        850.0
+
+------------------------------------------------------------
+TOP DOWN-REGULATED GENES
+------------------------------------------------------------
+  Gene             log2FC    Adj. p-value    Mean Ctrl   Mean Treat
+  CDH1             -2.170      2.1924e-07        900.0        200.0
+  APC              -1.852      5.8679e-07        650.0        180.0
+  ESR1             -1.837      1.2670e-08        750.0        210.0
+  PTEN             -1.678      1.2670e-08        800.0        250.0
+  BCL2             -1.670      1.7112e-08        700.0        220.0
+  RB1              -1.652      5.6322e-08       1100.0        350.0
+
+------------------------------------------------------------
+VOLCANO PLOT GUIDE
+------------------------------------------------------------
+  The volcano_data.csv can be plotted with any tool.
+  X-axis: log2 Fold Change  |  Y-axis: -log10(adj. p-value)
+  Points in upper-left  = significantly down-regulated
+  Points in upper-right = significantly up-regulated
+  Points near center    = not significant
+
+============================================================
+  End of Report
+============================================================

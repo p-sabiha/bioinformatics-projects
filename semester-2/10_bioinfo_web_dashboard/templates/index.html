@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}Bioinformatics Dashboard - Home{% endblock %}
+
+{% block content %}
+<h1>Bioinformatics Web Dashboard</h1>
+<p>Welcome to the Bioinformatics Web Dashboard. This application provides three
+   sequence analysis tools accessible through your web browser.</p>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 25px;">
+
+    <!-- DNA Analysis Card -->
+    <div style="background: white; border-radius: 8px; padding: 25px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); border-top: 4px solid #3498db;">
+        <h2 style="border: none; margin-top: 0; color: #3498db;">DNA Analysis</h2>
+        <p>Analyze a DNA sequence to obtain:</p>
+        <ul style="margin-left: 20px; margin-bottom: 15px;">
+            <li>Nucleotide composition (A, T, G, C counts)</li>
+            <li>GC content percentage</li>
+            <li>Reverse complement</li>
+            <li>mRNA transcript</li>
+        </ul>
+        <a href="/dna" class="btn" style="text-decoration: none;">Open DNA Tool</a>
+    </div>
+
+    <!-- Protein Analysis Card -->
+    <div style="background: white; border-radius: 8px; padding: 25px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); border-top: 4px solid #27ae60;">
+        <h2 style="border: none; margin-top: 0; color: #27ae60;">Protein Analysis</h2>
+        <p>Analyze a protein sequence to obtain:</p>
+        <ul style="margin-left: 20px; margin-bottom: 15px;">
+            <li>Amino acid composition</li>
+            <li>Molecular weight</li>
+            <li>Residue category breakdown</li>
+            <li>Composition bar chart</li>
+        </ul>
+        <a href="/protein" class="btn" style="text-decoration: none; background-color: #27ae60;">Open Protein Tool</a>
+    </div>
+
+    <!-- Alignment Card -->
+    <div style="background: white; border-radius: 8px; padding: 25px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); border-top: 4px solid #8e44ad;">
+        <h2 style="border: none; margin-top: 0; color: #8e44ad;">Sequence Alignment</h2>
+        <p>Align two sequences using Needleman-Wunsch:</p>
+        <ul style="margin-left: 20px; margin-bottom: 15px;">
+            <li>Global pairwise alignment</li>
+            <li>Visual alignment with match indicators</li>
+            <li>Alignment score and statistics</li>
+            <li>Identity percentage</li>
+        </ul>
+        <a href="/alignment" class="btn" style="text-decoration: none; background-color: #8e44ad;">Open Alignment Tool</a>
+    </div>
+
+</div>
+
+<div style="margin-top: 30px; padding: 20px; background-color: #eaf2f8; border-radius: 6px;">
+    <h2 style="border: none; margin-top: 0;">How to Use</h2>
+    <ol style="margin-left: 20px;">
+        <li>Select a tool from the navigation bar above or click a card.</li>
+        <li>Paste or type your sequence(s) into the input area.</li>
+        <li>Click the <strong>Analyze</strong> button to run the analysis.</li>
+        <li>View the results displayed below the input form.</li>
+    </ol>
+    <p style="margin-top: 10px;">
+        <strong>Supported formats:</strong> You can paste raw sequences or FASTA format
+        (lines starting with &gt; will be treated as headers and ignored).
+        Spaces, digits, and line breaks in sequences are automatically removed.
+    </p>
+</div>
+{% endblock %}

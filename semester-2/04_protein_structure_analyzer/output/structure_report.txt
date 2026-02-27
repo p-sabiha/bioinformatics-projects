@@ -1,0 +1,107 @@
+======================================================================
+       PROTEIN STRUCTURE ANALYSIS REPORT
+======================================================================
+
+Input file : sample_protein.pdb
+Total atoms: 200
+Residues   : 50
+Chains     : 1
+
+--- Chain Information ---
+  Chain A: 50 residues
+
+--- Amino Acid Sequence ---
+  Chain A (50 residues):
+       1  MAEKLAAKEL AKEFVQWLND GVTISYGRTL KIAEVDGTVI SEQTDATRVL
+
+--- Residue Composition ---
+  Residue      Count  Percentage
+  ------------ -----  --------
+  ALA (A)          6     12.0%
+  GLU (E)          5     10.0%
+  LEU (L)          5     10.0%
+  VAL (V)          5     10.0%
+  THR (T)          5     10.0%
+  LYS (K)          4      8.0%
+  ASP (D)          3      6.0%
+  GLY (G)          3      6.0%
+  ILE (I)          3      6.0%
+  GLN (Q)          2      4.0%
+  SER (S)          2      4.0%
+  ARG (R)          2      4.0%
+  MET (M)          1      2.0%
+  PHE (F)          1      2.0%
+  TRP (W)          1      2.0%
+  ASN (N)          1      2.0%
+  TYR (Y)          1      2.0%
+
+--- Backbone Dihedral Angles & Secondary Structure ---
+  Res# Residue      Phi      Psi  Structure   
+  ---- ----- -------- --------  ------------
+     1 MET        ---   -161.0  Coil        
+     2 ALA       31.9   -167.5  Coil        
+     3 GLU       73.4     31.2  Left-helix  
+     4 LYS      -55.0    -33.0  Alpha-helix 
+     5 LEU      -98.2    -19.1  Alpha-helix 
+     6 ALA      -79.9    -42.6  Alpha-helix 
+     7 ALA      -91.9    -22.1  Alpha-helix 
+     8 LYS      -85.3    -54.9  Alpha-helix 
+     9 GLU      -73.9    -38.0  Alpha-helix 
+    10 LEU      -70.9    -49.3  Alpha-helix 
+    11 ALA      -86.9    -17.3  Alpha-helix 
+    12 LYS      -90.9    -53.2  Alpha-helix 
+    13 GLU      -82.9    -29.4  Alpha-helix 
+    14 PHE      -73.5    -53.6  Alpha-helix 
+    15 VAL      -81.5    -15.4  Alpha-helix 
+    16 GLN      -91.1    -55.5  Alpha-helix 
+    17 TRP      -77.9    -27.8  Alpha-helix 
+    18 LEU      -78.6    -50.9  Alpha-helix 
+    19 ASN      -84.1    -16.7  Alpha-helix 
+    20 ASP      -92.1    -54.3  Alpha-helix 
+    21 GLY      -82.6    -25.4  Alpha-helix 
+    22 VAL      -78.6    -50.5  Alpha-helix 
+    23 THR      -83.1    -12.4  Alpha-helix 
+    24 ILE      -89.5    -51.5  Alpha-helix 
+    25 SER      -85.8    -22.6  Alpha-helix 
+    26 TYR      -75.0    -55.8  Alpha-helix 
+    27 GLY      -83.1     -8.4  Coil        
+    28 ARG      -98.1    -50.8  Alpha-helix 
+    29 THR      -80.8    -32.9  Alpha-helix 
+    30 LEU      -71.1    -53.8  Alpha-helix 
+    31 LYS      -78.7    -15.7  Alpha-helix 
+    32 ILE      -90.1    -53.9  Alpha-helix 
+    33 ALA      -82.0    -25.0  Alpha-helix 
+    34 GLU      -75.8    -56.0  Alpha-helix 
+    35 VAL      -85.3     -5.0  Coil        
+    36 ASP      -89.8    -52.5  Alpha-helix 
+    37 GLY      -90.0    -10.1  Alpha-helix 
+    38 THR      -80.8    -58.8  Alpha-helix 
+    39 VAL      -85.9     -5.7  Coil        
+    40 ILE      -91.9    -48.9  Alpha-helix 
+    41 SER      -90.5    -13.9  Alpha-helix 
+    42 GLU      -77.4    -55.6  Alpha-helix 
+    43 GLN      -88.1     -6.5  Coil        
+    44 THR      -85.4    -53.6  Alpha-helix 
+    45 ASP      -89.0    -10.0  Coil        
+    46 ALA      -78.2    -54.5  Alpha-helix 
+    47 THR      -89.8     -3.6  Coil        
+    48 ARG      -88.4    -51.2  Alpha-helix 
+    49 VAL      -96.5     -6.8  Coil        
+    50 LEU      -75.1      ---  Coil        
+
+--- Secondary Structure Summary ---
+  Alpha-helix      39 residues ( 78.0%)
+  Coil             10 residues ( 20.0%)
+  Left-helix        1 residues (  2.0%)
+
+--- Center of Mass ---
+  X =   11.232 A
+  Y =   -4.693 A
+  Z =   31.986 A
+
+--- Average B-factor ---
+  8.04
+
+======================================================================
+  End of Report
+======================================================================

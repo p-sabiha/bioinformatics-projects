@@ -1,0 +1,245 @@
+**********************************************************************
+    PAIRWISE SEQUENCE ALIGNMENT — FULL REPORT
+**********************************************************************
+
+Scoring scheme: ScoringScheme(match=2, mismatch=-1, gap=-2)
+
+
+######################################################################
+  PAIR 1: Sequence1_HumanHemoglobinAlpha_Fragment vs Sequence2_GorillaHemoglobinAlpha_Fragment
+######################################################################
+
+============================================================
+  Needleman-Wunsch (Global)
+============================================================
+
+  Sequences:
+    Sequence1: MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHFDLSH
+    Sequence2: MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLGFPTTKTYFPHFDLSH
+
+  Alignment:
+  Sequence1     MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHFDLSH
+                |||||||||||||||||||||||||||||||||||.|||||||||||||||
+  Sequence2     MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLGFPTTKTYFPHFDLSH
+
+  Statistics:
+  Algorithm        : Needleman-Wunsch (Global)
+  Alignment score  : 99
+  Alignment length : 51
+  Matches          : 50
+  Mismatches       : 1
+  Gaps             : 0
+  Identity         : 98.0%
+  Gap percentage   : 0.0%
+
+============================================================
+  Smith-Waterman (Local)
+============================================================
+
+  Sequences:
+    Sequence1: MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHFDLSH
+    Sequence2: MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLGFPTTKTYFPHFDLSH
+
+  Alignment:
+  Sequence1     MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHFDLSH
+                |||||||||||||||||||||||||||||||||||.|||||||||||||||
+  Sequence2     MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLGFPTTKTYFPHFDLSH
+
+  Statistics:
+  Algorithm        : Smith-Waterman (Local)
+  Alignment score  : 99
+  Alignment length : 51
+  Matches          : 50
+  Mismatches       : 1
+  Gaps             : 0
+  Identity         : 98.0%
+  Gap percentage   : 0.0%
+
+============================================================
+  COMPARISON: Global vs Local Alignment
+============================================================
+
+  Metric                     Global        Local
+  -------------------- ------------ ------------
+  Score                          99           99
+  Alignment length               51           51
+  Matches                        50           50
+  Mismatches                      1            1
+  Gaps                            0            0
+  Identity %                  98.0%        98.0%
+  Gap %                        0.0%         0.0%
+
+  Interpretation:
+    - High global identity suggests the sequences are closely related
+      across their entire length (likely orthologs).
+
+
+######################################################################
+  PAIR 2: Sequence3_HumanInsulin_BChain vs Sequence4_MouseInsulin_BChain
+######################################################################
+
+============================================================
+  Needleman-Wunsch (Global)
+============================================================
+
+  Sequences:
+    Sequence3: FVNQHLCGSHLVEALYLVCGERGFFYTPKT
+    Sequence4: FVKQHLCGSHLVEALYLVCGERGFFYTEKT
+
+  Alignment:
+  Sequence3     FVNQHLCGSHLVEALYLVCGERGFFYTPKT
+                ||.||||||||||||||||||||||||.||
+  Sequence4     FVKQHLCGSHLVEALYLVCGERGFFYTEKT
+
+  Statistics:
+  Algorithm        : Needleman-Wunsch (Global)
+  Alignment score  : 54
+  Alignment length : 30
+  Matches          : 28
+  Mismatches       : 2
+  Gaps             : 0
+  Identity         : 93.3%
+  Gap percentage   : 0.0%
+
+============================================================
+  Smith-Waterman (Local)
+============================================================
+
+  Sequences:
+    Sequence3: FVNQHLCGSHLVEALYLVCGERGFFYTPKT
+    Sequence4: FVKQHLCGSHLVEALYLVCGERGFFYTEKT
+
+  Alignment:
+  Sequence3     FVNQHLCGSHLVEALYLVCGERGFFYTPKT
+                ||.||||||||||||||||||||||||.||
+  Sequence4     FVKQHLCGSHLVEALYLVCGERGFFYTEKT
+
+  Statistics:
+  Algorithm        : Smith-Waterman (Local)
+  Alignment score  : 54
+  Alignment length : 30
+  Matches          : 28
+  Mismatches       : 2
+  Gaps             : 0
+  Identity         : 93.3%
+  Gap percentage   : 0.0%
+
+============================================================
+  COMPARISON: Global vs Local Alignment
+============================================================
+
+  Metric                     Global        Local
+  -------------------- ------------ ------------
+  Score                          54           54
+  Alignment length               30           30
+  Matches                        28           28
+  Mismatches                      2            2
+  Gaps                            0            0
+  Identity %                  93.3%        93.3%
+  Gap %                        0.0%         0.0%
+
+  Interpretation:
+    - High global identity suggests the sequences are closely related
+      across their entire length (likely orthologs).
+
+
+######################################################################
+  PAIR 3: Sequence5_Short_Demo_Seq1 vs Sequence6_Short_Demo_Seq2
+######################################################################
+
+============================================================
+  Needleman-Wunsch (Global)
+============================================================
+
+  Sequences:
+    Sequence5: AGTACGCA
+    Sequence6: TATGC
+
+  Scoring Matrix:
+         -    T    A    T    G    C  
+     --------------------------------
+   - |   0   -2   -4   -6   -8  -10 
+   A |  -2   -1    0   -2   -4   -6 
+   G |  -4   -3   -2   -1    0   -2 
+   T |  -6   -2   -4    0   -2   -1 
+   A |  -8   -4    0   -2   -1   -3 
+   C | -10   -6   -2   -1   -3    1 
+   G | -12   -8   -4   -3    1   -1 
+   C | -14  -10   -6   -5   -1    3 
+   A | -16  -12   -8   -7   -3    1 
+
+  Alignment:
+  Sequence5     AGTACGCA
+                  ||.|| 
+  Sequence6     --TATGC-
+
+  Statistics:
+  Algorithm        : Needleman-Wunsch (Global)
+  Alignment score  : 1
+  Alignment length : 8
+  Matches          : 4
+  Mismatches       : 1
+  Gaps             : 3
+  Identity         : 50.0%
+  Gap percentage   : 37.5%
+
+============================================================
+  Smith-Waterman (Local)
+============================================================
+
+  Sequences:
+    Sequence5: AGTACGCA
+    Sequence6: TATGC
+
+  Scoring Matrix:
+         -    T    A    T    G    C  
+     --------------------------------
+   - |   0    0    0    0    0    0 
+   A |   0    0    2    0    0    0 
+   G |   0    0    0    1    2    0 
+   T |   0    2    0    2    0    1 
+   A |   0    0    4    2    1    0 
+   C |   0    0    2    3    1    3 
+   G |   0    0    0    1    5    3 
+   C |   0    0    0    0    3    7 
+   A |   0    0    2    0    1    5 
+
+  Alignment:
+  Sequence5     TACGC
+                ||.||
+  Sequence6     TATGC
+
+  Statistics:
+  Algorithm        : Smith-Waterman (Local)
+  Alignment score  : 7
+  Alignment length : 5
+  Matches          : 4
+  Mismatches       : 1
+  Gaps             : 0
+  Identity         : 80.0%
+  Gap percentage   : 0.0%
+
+============================================================
+  COMPARISON: Global vs Local Alignment
+============================================================
+
+  Metric                     Global        Local
+  -------------------- ------------ ------------
+  Score                           1            7
+  Alignment length                8            5
+  Matches                         4            4
+  Mismatches                      1            1
+  Gaps                            3            0
+  Identity %                  50.0%        80.0%
+  Gap %                       37.5%         0.0%
+
+  Interpretation:
+    - Low global identity; sequences may share only local regions
+      of similarity.
+    - Local score > global score: the best matching region is
+      penalized by poor flanking regions in global alignment.
+
+
+**********************************************************************
+  End of Report
+**********************************************************************

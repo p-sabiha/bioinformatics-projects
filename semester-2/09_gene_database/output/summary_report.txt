@@ -1,0 +1,99 @@
+
+
+============================================================
+         DATABASE SUMMARY REPORT
+============================================================
+
+  Total genes:                20
+  Total proteins:             18
+  Total organisms:            4
+  Total expression records:   100
+
+------------------------------------------------------------
+  GENES PER ORGANISM
+------------------------------------------------------------
+  Homo sapiens                   (Human     )  8 genes
+  Mus musculus                   (Mouse     )  5 genes
+  Drosophila melanogaster        (Fruit fly )  4 genes
+  Arabidopsis thaliana           (Thale cress)  3 genes
+
+------------------------------------------------------------
+  GENE SIZE STATISTICS
+------------------------------------------------------------
+  Top 5 largest genes:
+    BRAF       (Homo sapiens        )       205,603 bp
+    EGFR       (Homo sapiens        )       192,612 bp
+    Egfr       (Mus musculus        )       169,100 bp
+    BRCA1      (Homo sapiens        )       125,951 bp
+    PTEN       (Homo sapiens        )       108,818 bp
+
+------------------------------------------------------------
+  TOP 10 MOST HIGHLY EXPRESSED GENES
+------------------------------------------------------------
+  Gene       Organism                  Tissue              TPM Condition
+  ---------------------------------------------------------------------------
+  GAPDH      Homo sapiens              Liver            2450.5 Normal
+  GAPDH      Homo sapiens              Liver            2450.5 Normal
+  ACTB       Homo sapiens              Muscle           2350.2 Normal
+  ACTB       Homo sapiens              Muscle           2350.2 Normal
+  Gapdh      Mus musculus              Liver            2280.5 Normal
+  Gapdh      Mus musculus              Liver            2280.5 Normal
+  Actb       Mus musculus              Muscle           2180.4 Normal
+  Actb       Mus musculus              Muscle           2180.4 Normal
+  ACTB       Homo sapiens              Heart            2120.3 Normal
+  ACTB       Homo sapiens              Heart            2120.3 Normal
+
+------------------------------------------------------------
+  AVERAGE EXPRESSION PER ORGANISM
+------------------------------------------------------------
+  Organism                          Avg TPM    Max TPM  Records
+  -----------------------------------------------------------------
+  Mus musculus                       1013.0     2280.5       18
+  Homo sapiens                        822.6     2450.5       56
+  Drosophila melanogaster             432.9      890.2       14
+  Arabidopsis thaliana                173.8      320.5       12
+
+------------------------------------------------------------
+  TOP 5 LARGEST PROTEINS (by molecular weight)
+------------------------------------------------------------
+  Protein                             Gene         Length      MW (Da)
+  ----------------------------------------------------------------------
+  Breast cancer type 2 susceptibility protein BRCA2          3418    384,229.0
+  Breast cancer type 1 susceptibility protein BRCA1          1863    207,721.0
+  Breast cancer type 1 (mouse)        Brca1          1812    202,150.0
+  Epidermal growth factor receptor (mouse) Egfr           1210    134,352.0
+  Epidermal growth factor receptor    EGFR           1210    134,277.0
+
+------------------------------------------------------------
+  CANCER vs NORMAL EXPRESSION COMPARISON
+------------------------------------------------------------
+  Gene       Tissue         Normal TPM   Cancer TPM  Fold Change
+  -----------------------------------------------------------------
+  TP53       Liver               125.3        890.5         7.11x
+  TP53       Liver               125.3        890.5         7.11x
+  TP53       Liver               125.3        890.5         7.11x
+  TP53       Liver               125.3        890.5         7.11x
+  BRAF       Skin                178.4       1250.8         7.01x
+  BRAF       Skin                178.4       1250.8         7.01x
+  BRAF       Skin                178.4       1250.8         7.01x
+  BRAF       Skin                178.4       1250.8         7.01x
+  EGFR       Lung                320.8       1850.6         5.77x
+  EGFR       Lung                320.8       1850.6         5.77x
+  EGFR       Lung                320.8       1850.6         5.77x
+  EGFR       Lung                320.8       1850.6         5.77x
+  BRCA2      Breast              145.6         38.9         0.27x
+  BRCA2      Breast              145.6         38.9         0.27x
+  BRCA2      Breast              145.6         38.9         0.27x
+  BRCA2      Breast              145.6         38.9         0.27x
+  BRCA1      Breast              210.4         52.1         0.25x
+  BRCA1      Breast              210.4         52.1         0.25x
+  BRCA1      Breast              210.4         52.1         0.25x
+  BRCA1      Breast              210.4         52.1         0.25x
+  PTEN       Brain               310.2         45.8         0.15x
+  PTEN       Brain               310.2         45.8         0.15x
+  PTEN       Brain               310.2         45.8         0.15x
+  PTEN       Brain               310.2         45.8         0.15x
+
+============================================================
+  END OF REPORT
+============================================================

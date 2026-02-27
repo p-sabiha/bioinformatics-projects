@@ -1,0 +1,21 @@
+gene_id,gene_name,organism,chromosome,start_pos,end_pos,strand,description
+ENSG00000141510,TP53,Homo sapiens,17,7668402,7687550,+,Tumor protein p53 - tumor suppressor
+ENSG00000012048,BRCA1,Homo sapiens,17,43044295,43170245,-,Breast cancer type 1 susceptibility protein
+ENSG00000146648,EGFR,Homo sapiens,7,55019017,55211628,+,Epidermal growth factor receptor
+ENSG00000111640,GAPDH,Homo sapiens,12,6534516,6538371,+,Glyceraldehyde-3-phosphate dehydrogenase
+ENSG00000075624,ACTB,Homo sapiens,7,5527148,5530601,-,Beta-actin cytoskeletal protein
+ENSG00000139618,BRCA2,Homo sapiens,13,32315474,32400266,+,Breast cancer type 2 susceptibility protein
+ENSG00000171862,PTEN,Homo sapiens,10,87863113,87971930,+,Phosphatase and tensin homolog
+ENSG00000157764,BRAF,Homo sapiens,7,140719327,140924929,-,B-Raf proto-oncogene serine/threonine kinase
+ENSMUSG00000059552,Trp53,Mus musculus,11,69580359,69591873,+,Transformation related protein 53
+ENSMUSG00000017146,Brca1,Mus musculus,11,101489375,101554991,-,Breast cancer 1 early onset
+ENSMUSG00000020053,Egfr,Mus musculus,11,16752479,16921578,+,Epidermal growth factor receptor
+ENSMUSG00000057666,Gapdh,Mus musculus,6,125161071,125165826,+,Glyceraldehyde-3-phosphate dehydrogenase
+ENSMUSG00000029580,Actb,Mus musculus,5,142903934,142906754,-,Actin beta
+FBgn0003996,w,Drosophila melanogaster,X,2684762,2687023,+,White eye color gene - ABC transporter
+FBgn0000028,Actn,Drosophila melanogaster,2L,2150438,2158530,+,Alpha-actinin
+FBgn0003900,Ubx,Drosophila melanogaster,3R,12558099,12632936,-,Ultrabithorax homeotic transcription factor
+FBgn0000166,bcd,Drosophila melanogaster,3R,6717198,6721614,+,Bicoid maternal effect morphogen
+AT1G01010,NAC001,Arabidopsis thaliana,1,3631,5899,+,NAC domain containing protein 1
+AT1G01020,ARV1,Arabidopsis thaliana,1,6788,9130,-,ARV1 family protein involved in sterol transport
+AT5G01010,TFL2,Arabidopsis thaliana,5,8953,12253,+,Terminal flower 2 - chromatin remodeling

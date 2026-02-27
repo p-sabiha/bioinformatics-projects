@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+{% block title %}Sequence Alignment - Bioinformatics Dashboard{% endblock %}
+
+{% block content %}
+<h1>Pairwise Sequence Alignment</h1>
+<p>Enter two sequences to perform a global alignment using the Needleman-Wunsch algorithm.
+   Works with both DNA and protein sequences.</p>
+
+<form method="POST">
+    <div class="form-group">
+        <label for="sequence1">Sequence 1:</label>
+        <textarea id="sequence1" name="sequence1" rows="4"
+                  placeholder="Enter first sequence...">{{ seq1_input }}</textarea>
+    </div>
+    <div class="form-group">
+        <label for="sequence2">Sequence 2:</label>
+        <textarea id="sequence2" name="sequence2" rows="4"
+                  placeholder="Enter second sequence...">{{ seq2_input }}</textarea>
+        <p class="sample-note">
+            Try these sample DNA sequences:<br>
+            Seq 1: ATGCGATCGATCGATCGATCG<br>
+            Seq 2: ATGCAATCAATCGATCATCG
+        </p>
+    </div>
+    <button type="submit" class="btn" style="background-color: #8e44ad;">Align Sequences</button>
+</form>
+
+{% if results %}
+    {% if results.error %}
+        <div class="error-box">{{ results.error }}</div>
+    {% else %}
+        <div class="results-box">
+            <h2>Alignment Results</h2>
+
+            <!-- Summary Stats -->
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <div class="stat-value">{{ results.score }}</div>
+                    <div class="stat-label">Alignment Score</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">{{ results.identity }}%</div>
+                    <div class="stat-label">Sequence Identity</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">{{ results.alignment_length }}</div>
+                    <div class="stat-label">Alignment Length</div>
+                </div>
+            </div>
+
+            <!-- Detailed Stats -->
+            <h2>Alignment Statistics</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Metric</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Matches</td>
+                        <td>{{ results.matches }} ({{ "%.1f"|format(results.matches / results.alignment_length * 100) }}%)</td>
+                    </tr>
+                    <tr>
+                        <td>Mismatches</td>
+                        <td>{{ results.mismatches }} ({{ "%.1f"|format(results.mismatches / results.alignment_length * 100) }}%)</td>
+                    </tr>
+                    <tr>
+                        <td>Gaps</td>
+                        <td>{{ results.gaps }} ({{ "%.1f"|format(results.gaps / results.alignment_length * 100) }}%)</td>
+                    </tr>
+                    <tr>
+                        <td>Scoring parameters</td>
+                        <td>Match: {{ results.match_score }}, Mismatch: {{ results.mismatch_penalty }}, Gap: {{ results.gap_penalty }}</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Visual Alignment -->
+            <h2>Visual Alignment</h2>
+            <p style="font-size: 0.85em; color: #7f8c8d;">
+                <strong>|</strong> = match &nbsp;&nbsp;
+                <strong>.</strong> = mismatch &nbsp;&nbsp;
+                <strong>(space)</strong> = gap
+            </p>
+
+            <div class="alignment-display">{% set chunk_size = 60 %}{% set seq1 = results.aligned1 %}{% set seq2 = results.aligned2 %}{% set matchl = results.match_line %}{% for start in range(0, results.alignment_length, chunk_size) %}{% set end = [start + chunk_size, results.alignment_length] | min %}
+Seq1  {{ "%4d"|format(start + 1) }}  {{ seq1[start:end] }}  {{ end }}
+              {{ matchl[start:end] }}
+Seq2  {{ "%4d"|format(start + 1) }}  {{ seq2[start:end] }}  {{ end }}
+{% endfor %}</div>
+
+        </div>
+    {% endif %}
+{% endif %}
+{% endblock %}

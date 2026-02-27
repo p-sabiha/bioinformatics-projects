@@ -1,0 +1,19 @@
+protein_id,gene_id,protein_name,length,molecular_weight,function_desc
+P04637,ENSG00000141510,Cellular tumor antigen p53,393,43653.0,Tumor suppressor that activates DNA repair and apoptosis
+P38398,ENSG00000012048,Breast cancer type 1 susceptibility protein,1863,207721.0,E3 ubiquitin ligase involved in DNA damage repair
+P00533,ENSG00000146648,Epidermal growth factor receptor,1210,134277.0,Receptor tyrosine kinase driving cell proliferation
+P04406,ENSG00000111640,Glyceraldehyde-3-phosphate dehydrogenase,335,36053.0,Catalyzes step in glycolysis
+P60709,ENSG00000075624,Actin cytoplasmic 1,375,41737.0,Cytoskeletal structural protein involved in cell motility
+P51587,ENSG00000139618,Breast cancer type 2 susceptibility protein,3418,384229.0,DNA repair via homologous recombination
+P60484,ENSG00000171862,Phosphatase and tensin homolog,403,47166.0,Lipid phosphatase and tumor suppressor
+P15056,ENSG00000157764,Serine/threonine-protein kinase B-raf,766,84437.0,MAP kinase signaling pathway component
+Q01279,ENSMUSG00000020053,Epidermal growth factor receptor (mouse),1210,134352.0,Mouse homolog of EGFR receptor tyrosine kinase
+P10361,ENSMUSG00000059552,Cellular tumor antigen p53 (mouse),387,43155.0,Mouse homolog of p53 tumor suppressor
+P48754,ENSMUSG00000017146,Breast cancer type 1 (mouse),1812,202150.0,Mouse homolog of BRCA1
+P16858,ENSMUSG00000057666,GAPDH (mouse),333,35787.0,Mouse glycolytic enzyme
+P60710,ENSMUSG00000029580,Actin cytoplasmic 1 (mouse),375,41737.0,Mouse beta-actin
+P45322,FBgn0003996,White protein,687,75952.0,ABC transporter for eye pigment precursors
+O46106,FBgn0000028,Alpha-actinin,889,102460.0,Actin crosslinking protein in Drosophila
+P83949,FBgn0003900,Ultrabithorax protein,389,40194.0,Homeotic selector for segment identity
+Q07218,AT1G01010,NAC domain-containing protein 1,317,35950.0,Transcription factor in plant development
+Q9LPK7,AT5G01010,Terminal flower 2,455,49250.0,Chromatin remodeling factor in flowering control

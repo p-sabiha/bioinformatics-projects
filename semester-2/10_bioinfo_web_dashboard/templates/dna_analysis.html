@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+{% block title %}DNA Analysis - Bioinformatics Dashboard{% endblock %}
+
+{% block content %}
+<h1>DNA Sequence Analysis</h1>
+<p>Enter a DNA sequence to calculate nucleotide composition, GC content,
+   reverse complement, and mRNA transcript.</p>
+
+<form method="POST">
+    <div class="form-group">
+        <label for="sequence">DNA Sequence:</label>
+        <textarea id="sequence" name="sequence" rows="6"
+                  placeholder="Paste your DNA sequence here (FASTA format or raw sequence)...">{{ sequence_input }}</textarea>
+        <p class="sample-note">
+            Try this sample: ATGGCCTCTCTGACCTTCAACAGCGACACCCACTCCTCCACCTTTGACGCTGGGGCTGGCATTG
+        </p>
+    </div>
+    <button type="submit" class="btn">Analyze DNA</button>
+</form>
+
+{% if results %}
+    {% if results.error %}
+        <div class="error-box">{{ results.error }}</div>
+    {% else %}
+        <div class="results-box">
+            <h2>Analysis Results</h2>
+
+            <!-- Summary Stats -->
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <div class="stat-value">{{ results.length }}</div>
+                    <div class="stat-label">Sequence Length (bp)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">{{ results.gc_content }}%</div>
+                    <div class="stat-label">GC Content</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">{{ results.at_gc_ratio }}</div>
+                    <div class="stat-label">AT/GC Ratio</div>
+                </div>
+            </div>
+
+            <!-- Nucleotide Counts -->
+            <h2>Nucleotide Composition</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nucleotide</th>
+                        <th>Count</th>
+                        <th>Percentage</th>
+                        <th>Visual</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for nt, count in results.counts.items() %}
+                    <tr>
+                        <td><strong>{{ nt }}</strong>
+                            {% if nt == 'A' %} (Adenine)
+                            {% elif nt == 'T' %} (Thymine)
+                            {% elif nt == 'G' %} (Guanine)
+                            {% elif nt == 'C' %} (Cytosine)
+                            {% endif %}
+                        </td>
+                        <td>{{ count }}</td>
+                        <td>{{ "%.1f"|format(count / results.length * 100) }}%</td>
+                        <td>
+                            <div class="bar-container">
+                                <div class="bar" style="width: {{ (count / results.length * 300)|int }}px;
+                                    {% if nt == 'A' %}background-color: #e74c3c;
+                                    {% elif nt == 'T' %}background-color: #3498db;
+                                    {% elif nt == 'G' %}background-color: #27ae60;
+                                    {% elif nt == 'C' %}background-color: #f39c12;
+                                    {% endif %}
+                                "></div>
+                            </div>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+
+            <!-- Reverse Complement -->
+            <h2>Reverse Complement</h2>
+            <p>The complementary strand read in the 3' to 5' direction:</p>
+            <div class="sequence-display">{{ results.reverse_complement }}</div>
+
+            <!-- mRNA Transcript -->
+            <h2>mRNA Transcript</h2>
+            <p>Transcribed sequence (T replaced with U):</p>
+            <div class="sequence-display">{{ results.mrna }}</div>
+
+            <!-- Original Sequence -->
+            <h2>Input Sequence (cleaned)</h2>
+            <div class="sequence-display">{{ results.sequence }}</div>
+        </div>
+    {% endif %}
+{% endif %}
+{% endblock %}
