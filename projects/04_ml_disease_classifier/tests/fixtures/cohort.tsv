@@ -1,0 +1,12 @@
+!Sample_geo_accession	GSM2630758	GSM2630759	GSM2630767	GSM2631208	GSM2631312
+!Sample_characteristics_ch1	subject_id: L3012	subject_id: L2838	subject_id: L3066	disease label: HD_HD_BATCH	subject_id: L4027
+!Sample_characteristics_ch1	disease label: CONTROL	disease label: IPD	disease label: DRD	batch: 01/09/08_L	disease label: CONTROL
+!Sample_characteristics_ch1	batch: 01/15/08_L	batch: 01/15/08_L	batch: 02/22/08_L	learning set: TEST	batch: 03/05/10_L
+!Sample_characteristics_ch1	learning set: TRAINING	learning set: TRAINING	learning set: VALIDATION	genetic (mutated pd genes): NA	learning set: TEST
+!Sample_characteristics_ch1	genetic (mutated pd genes): NONE	genetic (mutated pd genes): NONE	genetic (mutated pd genes): NONE	age at 1st symptoms: NA	updrs ii: 0
+!series_matrix_table_begin
+ID_REF	GSM2631312	GSM2631208	GSM2630767	GSM2630759	GSM2630758
+1007_s_at	5.989	5.199	5.147	4.952	5.397
+1053_at	5.228	5.822	5.489	5.198	5.199
+1552263_at	5.761	8.516	7.867	7.725	6.51
+1552264_a_at	8.035	9.049	8.907	8.654	7.763

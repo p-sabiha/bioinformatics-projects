@@ -1,0 +1,5 @@
+stage,reads
+Recovered,8822
+After fastp,8752
+Mapped,8750
+Proper pairs,8746
