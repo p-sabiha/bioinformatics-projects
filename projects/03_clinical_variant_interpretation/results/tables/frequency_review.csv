@@ -1,0 +1,211 @@
+chrom,pos,ref,alt,variation_id,hgvs,clinvar,review,gnomad_filter,af,an,af_sas,an_sas,max_faf95,group,evidence
+17,43045694,G,C,55634,NC_000017.11:g.43045694G>C,Benign,reviewed_by_expert_panel,PASS,6.56912e-05,1461382.0,0.0,86126.0,6.61e-05,nfe,BS1 supporting range
+17,43045698,T,G,183951,NC_000017.11:g.43045698T>G,Benign,reviewed_by_expert_panel,PASS,3.69497e-05,1461448.0,0.00060364,86144.0,0.00047235,sas,BS1 strong range
+17,43047654,T,C,55585,NC_000017.11:g.43047654T>C,Benign/Likely_benign,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,7.11408e-05,1461890.0,0.0,86258.0,9.928e-05,eas,BS1 supporting range
+17,43047680,C,T,184631,NC_000017.11:g.43047680C>T,Likely_benign,reviewed_by_expert_panel,PASS,1.29969e-05,1461888.0,0.000150711,86258.0,8.885e-05,sas,BS1 supporting range
+17,43047681,A,G,185996,NC_000017.11:g.43047681A>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,3.42024e-06,1461886.0,0.0,86258.0,3.982e-05,afr,BS1 supporting range
+17,43047694,G,C,55570,NC_000017.11:g.43047694G>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,8.20862e-06,1461878.0,5.7967e-05,86256.0,2.985e-05,amr,BS1 supporting range
+17,43047699,A,T,55568,NC_000017.11:g.43047699A>T,Benign,reviewed_by_expert_panel,PASS,6.15648e-05,1461874.0,0.0,86258.0,0.00025942,amr,BS1 strong range
+17,43049125,C,T,142834,NC_000017.11:g.43049125C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.23147e-05,1461668.0,0.000208705,86246.0,0.00013405,sas,BS1 strong range
+17,43049179,A,G,37659,NC_000017.11:g.43049179A>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,4.85688e-05,1461844.0,0.0,86256.0,0.00121671,afr,BA1 range
+17,43049180,T,G,55545,NC_000017.11:g.43049180T>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,4.10442e-06,1461838.0,0.0,86256.0,6.511e-05,eas,BS1 supporting range
+17,43051071,A,C,17694,NC_000017.11:g.43051071A>C,Pathogenic,reviewed_by_expert_panel,PASS,2.73637e-06,1461792.0,0.0,86256.0,3.983e-05,afr,BS1 supporting range
+17,43051077,G,A,55522,NC_000017.11:g.43051077G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,6.15671e-06,1461820.0,0.0,86256.0,8.198e-05,eas,BS1 supporting range
+17,43051089,T,C,55513,NC_000017.11:g.43051089T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,4.65174e-05,1461820.0,0.000753571,86256.0,0.00060604,sas,BS1 strong range
+17,43057069,C,G,462666,NC_000017.11:g.43057069C>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.64183e-05,1461786.0,0.000278267,86248.0,0.00019169,sas,BS1 strong range
+17,43057074,G,C,482908,NC_000017.11:g.43057074G>C,Uncertain_significance,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,3.42046e-06,1461792.0,0.0,86256.0,4.907e-05,eas,BS1 supporting range
+17,43057077,C,T,55481,NC_000017.11:g.43057077C>T,Benign,reviewed_by_expert_panel,PASS,5.06227e-05,1461796.0,0.0,86248.0,4.987e-05,nfe,BS1 supporting range
+17,43057131,T,C,55453,NC_000017.11:g.43057131T>C,Benign,reviewed_by_expert_panel,PASS,5.88359e-05,1461692.0,0.0,86256.0,6.235e-05,nfe,BS1 supporting range
+17,43063337,T,C,55447,NC_000017.11:g.43063337T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,9.60748e-06,1457198.0,0.0,86170.0,0.00014024,afr,BS1 strong range
+17,43063368,T,C,55438,NC_000017.11:g.43063368T>C,Benign,reviewed_by_expert_panel,PASS,0.000126759,1459460.0,0.0,86202.0,0.00069446,amr,BS1 strong range
+17,43063898,C,T,801083,NC_000017.11:g.43063898C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.29982e-05,1461738.0,0.000173905,86254.0,0.00010712,sas,BS1 strong range
+17,43063903,G,A,37640,NC_000017.11:g.43063903G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.4367e-05,1461684.0,0.0,86250.0,0.00018341,afr,BS1 strong range
+17,43063909,C,G,55406,NC_000017.11:g.43063909C>G,Benign,reviewed_by_expert_panel,PASS,4.44655e-05,1461806.0,0.0,86252.0,0.00023608,mid,BS1 strong range
+17,43063930,C,T,37636,NC_000017.11:g.43063930C>T,Pathogenic,reviewed_by_expert_panel,PASS,1.91545e-05,1461796.0,1.15939e-05,86252.0,2.005e-05,eas,BS1 supporting range
+17,43067614,T,G,55370,NC_000017.11:g.43067614T>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.23459e-05,1457970.0,0.0,86200.0,0.00029326,eas,BS1 strong range
+17,43067677,C,A,41831,NC_000017.11:g.43067677C>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,8.3534e-05,1460484.0,0.0,86222.0,8.541e-05,nfe,BS1 supporting range
+17,43070929,A,G,55339,NC_000017.11:g.43070929A>G,Benign,reviewed_by_expert_panel,PASS,1.23136e-05,1461804.0,0.0,86258.0,0.00021265,eas,BS1 strong range
+17,43070958,C,T,41830,NC_000017.11:g.43070958C>T,Benign,reviewed_by_expert_panel,PASS,0.0147072,1461872.0,0.0360894,86258.0,0.0350313,sas,BA1 range
+17,43070980,C,G,142312,NC_000017.11:g.43070980C>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.23128e-05,1461892.0,0.0,86258.0,0.00027559,afr,BS1 strong range
+17,43071004,G,A,55314,NC_000017.11:g.43071004G>A,Benign,reviewed_by_expert_panel,PASS,4.03589e-05,1461884.0,0.0,86258.0,3.977e-05,nfe,BS1 supporting range
+17,43071031,A,G,41828,NC_000017.11:g.43071031A>G,Benign,reviewed_by_expert_panel,PASS,0.000945352,1461890.0,0.000428946,86258.0,0.0119011,eas,BA1 range
+17,43071032,T,C,55306,NC_000017.11:g.43071032T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,4.2411e-05,1461884.0,2.31863e-05,86258.0,4.091e-05,nfe,BS1 supporting range
+17,43071068,C,T,971555,NC_000017.11:g.43071068C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.05216e-06,1461874.0,0.0,86256.0,2.375e-05,afr,BS1 supporting range
+17,43071074,G,A,55301,NC_000017.11:g.43071074G>A,Benign,reviewed_by_expert_panel,PASS,6.08814e-05,1461858.0,0.0,86256.0,0.00166981,afr,BA1 range
+17,43071077,T,A,37613,NC_000017.11:g.43071077T>A,Benign/Likely_benign,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,1.4365e-05,1461884.0,0.0,86256.0,0.00034723,afr,BS1 strong range
+17,43071077,T,C,41827,NC_000017.11:g.43071077T>C,Benign,reviewed_by_expert_panel,PASS,0.339841,1461858.0,0.499258,86256.0,0.495306,sas,BA1 range
+17,43071098,T,C,37612,NC_000017.11:g.43071098T>C,Benign,reviewed_by_expert_panel,PASS,3.21515e-05,1461830.0,0.0,86254.0,2.913e-05,nfe,BS1 supporting range
+17,43071138,G,C,183931,NC_000017.11:g.43071138G>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,3.42023e-06,1461888.0,1.15931e-05,86258.0,6.092e-05,mid,BS1 supporting range
+17,43071148,C,T,55284,NC_000017.11:g.43071148C>T,Likely_benign,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,1.71011e-05,1461890.0,0.000162304,86258.0,9.791e-05,sas,BS1 supporting range
+17,43071149,G,A,55283,NC_000017.11:g.43071149G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.29969e-05,1461884.0,8.11519e-05,86258.0,3.765e-05,sas,BS1 supporting range
+17,43071151,G,A,2957934,NC_000017.11:g.43071151G>A,Uncertain_significance,"criteria_provided,_single_submitter",PASS,4.78834e-06,1461884.0,6.95588e-05,86258.0,2.995e-05,sas,BS1 supporting range
+17,43071166,C,T,230482,NC_000017.11:g.43071166C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,5.4724e-06,1461882.0,0.0,86256.0,9.928e-05,eas,BS1 supporting range
+17,43071185,A,G,55272,NC_000017.11:g.43071185A>G,Benign/Likely_benign,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,9.09784e-05,1461886.0,0.0,86258.0,0.00283962,eas,BA1 range
+17,43071215,C,T,489723,NC_000017.11:g.43071215C>T,Uncertain_significance,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,4.78838e-06,1461872.0,5.79656e-05,86258.0,2.194e-05,sas,BS1 supporting range
+17,43071223,A,G,55262,NC_000017.11:g.43071223A>G,Benign,reviewed_by_expert_panel,PASS,6.01978e-05,1461848.0,0.0,86258.0,0.00199388,afr,BA1 range
+17,43071232,G,A,55259,NC_000017.11:g.43071232G>A,Benign/Likely_benign,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,0.000116299,1461754.0,3.47802e-05,86256.0,0.003451,afr,BA1 range
+17,43074352,A,G,433716,NC_000017.11:g.43074352A>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,3.62581e-05,1461742.0,0.0,86250.0,3.717e-05,nfe,BS1 supporting range
+17,43074370,C,G,479201,NC_000017.11:g.43074370C>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,4.78866e-06,1461786.0,6.95668e-05,86248.0,2.995e-05,sas,BS1 supporting range
+17,43074370,C,T,55245,NC_000017.11:g.43074370C>T,Benign,reviewed_by_expert_panel,PASS,0.000127242,1461786.0,0.000289862,86248.0,0.00094072,mid,BS1 strong range
+17,43074381,G,C,55242,NC_000017.11:g.43074381G>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.46269e-05,1461816.0,0.0,86248.0,2.37e-05,nfe,BS1 supporting range
+17,43074406,C,T,55235,NC_000017.11:g.43074406C>T,Benign,reviewed_by_expert_panel,PASS,0.00022369,1461844.0,0.0,86254.0,0.00465039,afr,BA1 range
+17,43074421,T,C,55233,NC_000017.11:g.43074421T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.05277e-06,1461442.0,0.0,86246.0,2.375e-05,afr,BS1 supporting range
+17,43074471,C,A,41826,NC_000017.11:g.43074471C>A,Benign,reviewed_by_expert_panel,PASS,0.00316381,1461844.0,0.000695604,86256.0,0.00357479,nfe,BA1 range
+17,43074486,C,G,41825,NC_000017.11:g.43074486C>G,Benign,reviewed_by_expert_panel,PASS,4.17288e-05,1461820.0,3.4781e-05,86254.0,6.092e-05,mid,BS1 supporting range
+17,43076492,C,T,55208,NC_000017.11:g.43076492C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73708e-06,1461410.0,0.0,86244.0,2.376e-05,afr,BS1 supporting range
+17,43076562,T,A,89064,NC_000017.11:g.43076562T>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.43696e-05,1461416.0,0.0,86246.0,0.00020651,amr,BS1 strong range
+17,43079334,C,T,371872,NC_000017.11:g.43079334C>T,Likely_benign,no_assertion_criteria_provided,PASS,5.13619e-05,1440756.0,0.0,86092.0,0.00131081,amr,BA1 range
+17,43079339,A,G,523689,NC_000017.11:g.43079339A>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,5.06199e-05,1442122.0,0.0,86114.0,0.00020678,afr,BS1 strong range
+17,43079340,T,C,371813,NC_000017.11:g.43079340T>C,Uncertain_significance,no_assertion_criteria_provided,PASS,1.52528e-05,1442362.0,2.32218e-05,86126.0,5.807e-05,amr,BS1 supporting range
+17,43082434,G,C,17676,NC_000017.11:g.43082434G>C,Benign,reviewed_by_expert_panel,PASS,4.24124e-05,1461838.0,0.0,86256.0,3.804e-05,nfe,BS1 supporting range
+17,43082472,G,A,950626,NC_000017.11:g.43082472G>A,Uncertain_significance,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,3.4203e-06,1461860.0,0.0,86258.0,3.348e-05,eas,BS1 supporting range
+17,43082488,G,A,252880,NC_000017.11:g.43082488G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,3.42043e-06,1461806.0,5.7971e-05,86250.0,2.194e-05,sas,BS1 supporting range
+17,43082500,G,A,55156,NC_000017.11:g.43082500G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.36815e-05,1461832.0,0.0,86256.0,4.358e-05,amr,BS1 supporting range
+17,43082548,T,C,37575,NC_000017.11:g.43082548T>C,Likely_benign,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,2.5994e-05,1461876.0,0.000324608,86258.0,0.00023044,sas,BS1 strong range
+17,43082557,G,A,55140,NC_000017.11:g.43082557G>A,Benign,reviewed_by_expert_panel,PASS,2.94144e-05,1461868.0,0.0,86258.0,2.625e-05,nfe,BS1 supporting range
+17,43090963,C,T,55119,NC_000017.11:g.43090963C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,3.42612e-06,1459378.0,0.0,85704.0,3.348e-05,eas,BS1 supporting range
+17,43090997,C,T,55111,NC_000017.11:g.43090997C>T,Benign,reviewed_by_expert_panel,PASS,7.0519e-05,1460600.0,5.81666e-05,85960.0,0.00052256,amr,BS1 strong range
+17,43091026,G,A,824595,NC_000017.11:g.43091026G>A,Uncertain_significance,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,4.11051e-06,1459672.0,5.82859e-05,85784.0,2.203e-05,sas,BS1 supporting range
+17,43092377,T,C,232778,NC_000017.11:g.43092377T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,6.15737e-06,1461664.0,6.95652e-05,86250.0,2.995e-05,sas,BS1 supporting range
+17,43092388,C,T,54776,NC_000017.11:g.43092388C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,6.84155e-06,1461658.0,0.0,86248.0,0.00011826,afr,BS1 strong range
+17,43092412,C,T,17670,NC_000017.11:g.43092412C>T,Benign,reviewed_by_expert_panel,PASS,0.0197693,1461662.0,0.00594755,86254.0,0.0230845,nfe,BA1 range
+17,43092418,T,C,41815,NC_000017.11:g.43092418T>C,Benign,reviewed_by_expert_panel,PASS,0.337279,1461460.0,0.498632,86246.0,0.494683,sas,BA1 range
+17,43092448,C,T,37507,NC_000017.11:g.43092448C>T,Benign,reviewed_by_expert_panel,PASS,0.000173775,1461660.0,6.9562e-05,86254.0,0.00345981,amr,BA1 range
+17,43092449,G,A,37506,NC_000017.11:g.43092449G>A,Benign,reviewed_by_expert_panel,PASS,3.35232e-05,1461676.0,5.79683e-05,86254.0,2.711e-05,nfe,BS1 supporting range
+17,43092507,C,T,41814,NC_000017.11:g.43092507C>T,Benign,reviewed_by_expert_panel,PASS,0.000596575,1461676.0,0.000510157,86248.0,0.00188104,amr,BA1 range
+17,43092509,T,C,54755,NC_000017.11:g.43092509T>C,Benign,reviewed_by_expert_panel,PASS,9.16709e-05,1461750.0,1.15937e-05,86254.0,0.00237533,afr,BA1 range
+17,43092562,A,G,233926,NC_000017.11:g.43092562A>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73637e-06,1461792.0,0.0,86250.0,3.349e-05,eas,BS1 supporting range
+17,43092596,G,A,54727,NC_000017.11:g.43092596G>A,Likely_benign,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,1.09454e-05,1461798.0,0.0,86252.0,6.092e-05,mid,BS1 supporting range
+17,43092758,T,C,185111,NC_000017.11:g.43092758T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.32589e-05,1461806.0,0.0,86252.0,2.116e-05,nfe,BS1 supporting range
+17,43092758,T,G,37489,NC_000017.11:g.43092758T>G,Benign,reviewed_by_expert_panel,PASS,2.94157e-05,1461806.0,1.15939e-05,86252.0,0.00079806,afr,BS1 strong range
+17,43092773,C,T,37488,NC_000017.11:g.43092773C>T,Benign,reviewed_by_expert_panel,PASS,7.52502e-06,1461790.0,0.0,86252.0,2.985e-05,amr,BS1 supporting range
+17,43092796,T,C,37487,NC_000017.11:g.43092796T>C,Likely_benign,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,7.52555e-06,1461688.0,0.0,86238.0,0.00013745,amr,BS1 strong range
+17,43092805,T,A,37486,NC_000017.11:g.43092805T>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.84721e-05,1461660.0,0.0,86242.0,0.000396,eas,BS1 strong range
+17,43092825,T,G,91597,NC_000017.11:g.43092825T>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,8.20952e-06,1461718.0,0.000139137,86246.0,7.998e-05,sas,BS1 supporting range
+17,43092862,C,A,37479,NC_000017.11:g.43092862C>A,Benign,reviewed_by_expert_panel,PASS,3.62595e-05,1461684.0,0.0,86254.0,3.631e-05,nfe,BS1 supporting range
+17,43092869,G,A,54632,NC_000017.11:g.43092869G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.66819e-05,1461666.0,0.0,86256.0,0.00010427,amr,BS1 strong range
+17,43092908,G,C,1793976,NC_000017.11:g.43092908G>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,6.15791e-06,1461536.0,9.27493e-05,86254.0,4.579e-05,sas,BS1 supporting range
+17,43092919,G,A,41812,NC_000017.11:g.43092919G>A,Benign,reviewed_by_expert_panel,PASS,0.364494,1461288.0,0.527571,86250.0,0.823072,afr,BA1 range
+17,43092919,G,C,91594,NC_000017.11:g.43092919G>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73705e-06,1461428.0,0.0,86254.0,2.985e-05,amr,BS1 supporting range
+17,43092935,G,A,41811,NC_000017.11:g.43092935G>A,Benign,reviewed_by_expert_panel,PASS,0.00020186,1461406.0,5.79724e-05,86248.0,0.00021966,nfe,BS1 strong range
+17,43092947,T,C,37476,NC_000017.11:g.43092947T>C,Benign,reviewed_by_expert_panel,PASS,4.17386e-05,1461478.0,5.79737e-05,86246.0,6.092e-05,mid,BS1 supporting range
+17,43092965,A,G,54604,NC_000017.11:g.43092965A>G,Benign,reviewed_by_expert_panel,PASS,0.000457798,1461344.0,0.000440651,86236.0,0.0128283,eas,BA1 range
+17,43092967,T,G,186203,NC_000017.11:g.43092967T>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73761e-06,1461130.0,0.0,86230.0,3.349e-05,eas,BS1 supporting range
+17,43093004,T,C,54592,NC_000017.11:g.43093004T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,4.10515e-06,1461578.0,0.0,86240.0,6.512e-05,eas,BS1 supporting range
+17,43093006,T,C,91592,NC_000017.11:g.43093006T>C,Benign,reviewed_by_expert_panel,PASS,4.10516e-05,1461576.0,0.0,86242.0,4.006e-05,nfe,BS1 supporting range
+17,43093009,C,T,54591,NC_000017.11:g.43093009C>T,Benign/Likely_benign,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,7.3896e-05,1461514.0,2.31943e-05,86228.0,7.399e-05,nfe,BS1 supporting range
+17,43093010,G,A,17681,NC_000017.11:g.43093010G>A,Benign,reviewed_by_expert_panel,PASS,0.00265544,1461526.0,0.0019134,86234.0,0.00301904,nfe,BA1 range
+17,43093030,C,T,462587,NC_000017.11:g.43093030C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,6.84168e-06,1461630.0,9.27579e-05,86246.0,4.579e-05,sas,BS1 supporting range
+17,43093054,G,T,37473,NC_000017.11:g.43093054G>T,Benign,reviewed_by_expert_panel,PASS,0.000355099,1461564.0,1.15939e-05,86252.0,0.00040114,nfe,BS1 strong range
+17,43093073,T,C,41810,NC_000017.11:g.43093073T>C,Benign,reviewed_by_expert_panel,PASS,0.000936729,1461468.0,6.95636e-05,86252.0,0.0311866,afr,BA1 range
+17,43093084,T,C,37470,NC_000017.11:g.43093084T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,4.51613e-05,1461428.0,0.0,86252.0,4.525e-05,nfe,BS1 supporting range
+17,43093103,T,A,54567,NC_000017.11:g.43093103T>A,Benign,reviewed_by_expert_panel,PASS,0.000122489,1461354.0,0.0,86244.0,0.00012977,nfe,BS1 strong range
+17,43093105,T,C,37468,NC_000017.11:g.43093105T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.94248e-05,1461352.0,0.00044061,86244.0,0.00032957,sas,BS1 strong range
+17,43093119,C,G,54561,NC_000017.11:g.43093119C>G,Benign,reviewed_by_expert_panel,PASS,6.29572e-05,1461310.0,6.95862e-05,86224.0,5.423e-05,nfe,BS1 supporting range
+17,43093139,G,A,91587,NC_000017.11:g.43093139G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73725e-06,1461318.0,0.0,86222.0,2.375e-05,afr,BS1 supporting range
+17,43093144,G,A,54551,NC_000017.11:g.43093144G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.09489e-05,1461336.0,0.0,86230.0,0.00025253,eas,BS1 strong range
+17,43093163,T,C,37465,NC_000017.11:g.43093163T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,4.85806e-05,1461490.0,0.0,86232.0,0.00150938,afr,BA1 range
+17,43093180,G,A,37464,NC_000017.11:g.43093180G>A,Benign,reviewed_by_expert_panel,PASS,4.92616e-05,1461586.0,1.15985e-05,86218.0,0.00089055,amr,BS1 strong range
+17,43093184,T,C,54541,NC_000017.11:g.43093184T>C,Benign/Likely_benign,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,1.16307e-05,1461652.0,0.0,86226.0,0.00023284,eas,BS1 strong range
+17,43093216,A,G,41809,NC_000017.11:g.43093216A>G,Benign,reviewed_by_expert_panel,PASS,0.00025586,1461736.0,0.0,86250.0,0.00029155,nfe,BS1 strong range
+17,43093229,T,C,91583,NC_000017.11:g.43093229T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73646e-06,1461740.0,0.0,86250.0,2.004e-05,eas,BS1 supporting range
+17,43093245,T,A,54522,NC_000017.11:g.43093245T>A,Benign,reviewed_by_expert_panel,PASS,2.668e-05,1461768.0,0.000139127,86252.0,0.00043729,eas,BS1 strong range
+17,43093313,C,A,185481,NC_000017.11:g.43093313C>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.05269e-06,1461498.0,0.0,86190.0,6.092e-05,mid,BS1 supporting range
+17,43093364,T,C,37454,NC_000017.11:g.43093364T>C,Benign,reviewed_by_expert_panel,PASS,0.000175141,1461680.0,3.4802e-05,86202.0,0.00482013,afr,BA1 range
+17,43093376,T,C,37452,NC_000017.11:g.43093376T>C,Benign,reviewed_by_expert_panel,PASS,2.59966e-05,1461728.0,0.0,86224.0,0.00077215,afr,BS1 strong range
+17,43093408,G,T,37447,NC_000017.11:g.43093408G>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,3.83092e-05,1461790.0,0.000405788,86252.0,0.00029977,sas,BS1 strong range
+17,43093411,C,T,54468,NC_000017.11:g.43093411C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,4.10456e-06,1461790.0,0.0,86254.0,5.849e-05,afr,BS1 supporting range
+17,43093448,C,A,54456,NC_000017.11:g.43093448C>A,Benign,reviewed_by_expert_panel,PASS,4.03627e-05,1461746.0,0.0,86252.0,3.171e-05,nfe,BS1 supporting range
+17,43093454,C,T,41808,NC_000017.11:g.43093454C>T,Benign,reviewed_by_expert_panel,PASS,0.0711073,1461706.0,0.0359462,86240.0,0.0777997,nfe,BA1 range
+17,43093457,G,A,433700,NC_000017.11:g.43093457G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,8.20938e-06,1461742.0,0.000127536,86250.0,7.124e-05,sas,BS1 supporting range
+17,43093463,T,C,141034,NC_000017.11:g.43093463T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73642e-06,1461766.0,0.0,86250.0,2.004e-05,eas,BS1 supporting range
+17,43093471,T,G,37443,NC_000017.11:g.43093471T>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,5.33595e-05,1461784.0,0.0,86252.0,5.597e-05,nfe,BS1 supporting range
+17,43093523,C,T,54433,NC_000017.11:g.43093523C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73646e-06,1461740.0,0.0,86254.0,2.985e-05,amr,BS1 supporting range
+17,43093525,A,G,37442,NC_000017.11:g.43093525A>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,8.89349e-06,1461744.0,1.15937e-05,86254.0,0.00017348,eas,BS1 strong range
+17,43093529,G,A,37441,NC_000017.11:g.43093529G>A,Benign,reviewed_by_expert_panel,PASS,4.78883e-05,1461736.0,0.0,86254.0,4.786e-05,nfe,BS1 supporting range
+17,43093601,A,T,409347,NC_000017.11:g.43093601A>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,5.47279e-06,1461778.0,0.0,86244.0,9.931e-05,eas,BS1 supporting range
+17,43093633,G,A,91568,NC_000017.11:g.43093633G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73637e-06,1461792.0,0.0,86250.0,2.985e-05,amr,BS1 supporting range
+17,43093636,C,T,54385,NC_000017.11:g.43093636C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73636e-06,1461794.0,0.0,86250.0,6.092e-05,mid,BS1 supporting range
+17,43093652,C,T,54377,NC_000017.11:g.43093652C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,8.20903e-06,1461804.0,0.0,86254.0,8.2e-05,eas,BS1 supporting range
+17,43093666,G,A,54371,NC_000017.11:g.43093666G>A,Benign,reviewed_by_expert_panel,PASS,8.27765e-05,1461768.0,0.0,86250.0,8.389e-05,nfe,BS1 supporting range
+17,43093729,T,C,188204,NC_000017.11:g.43093729T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,4.10469e-06,1461744.0,0.0,86254.0,2.374e-05,afr,BS1 supporting range
+17,43093742,C,T,41806,NC_000017.11:g.43093742C>T,Benign,reviewed_by_expert_panel,PASS,0.00016556,1461706.0,1.15953e-05,86242.0,0.00016935,nfe,BS1 strong range
+17,43093769,T,C,531235,NC_000017.11:g.43093769T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73666e-06,1461636.0,0.0,86226.0,2.985e-05,amr,BS1 supporting range
+17,43093784,T,C,91562,NC_000017.11:g.43093784T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,5.47405e-06,1461442.0,0.0,86192.0,9.758e-05,afr,BS1 supporting range
+17,43093807,T,C,186110,NC_000017.11:g.43093807T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73724e-05,1461324.0,0.0,86182.0,0.00029995,afr,BS1 strong range
+17,43093808,C,T,54334,NC_000017.11:g.43093808C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.98471e-05,1461170.0,9.28785e-05,86134.0,4.584e-05,sas,BS1 supporting range
+17,43093818,T,C,186051,NC_000017.11:g.43093818T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,4.10593e-06,1461300.0,0.0,86200.0,5.858e-05,afr,BS1 supporting range
+17,43093828,G,A,54329,NC_000017.11:g.43093828G>A,Benign,reviewed_by_expert_panel,PASS,8.21281e-06,1461132.0,1.16082e-05,86146.0,0.00014164,mid,BS1 strong range
+17,43093883,T,G,37423,NC_000017.11:g.43093883T>G,Benign,reviewed_by_expert_panel,PASS,0.000334564,1461604.0,0.000313065,86244.0,0.0151224,mid,BA1 range
+17,43093915,G,A,54310,NC_000017.11:g.43093915G>A,Benign,reviewed_by_expert_panel,PASS,5.19964e-05,1461640.0,0.000440702,86226.0,0.00032963,sas,BS1 strong range
+17,43093922,T,C,91558,NC_000017.11:g.43093922T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.02622e-05,1461682.0,0.0,86232.0,0.00027559,afr,BS1 strong range
+17,43093950,C,G,54300,NC_000017.11:g.43093950C>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.80519e-05,1461576.0,0.0,86172.0,2.743e-05,nfe,BS1 supporting range
+17,43093958,C,T,54298,NC_000017.11:g.43093958C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,6.84273e-06,1461404.0,0.0,86110.0,0.00011832,afr,BS1 strong range
+17,43093970,C,T,54291,NC_000017.11:g.43093970C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.1897e-05,1461386.0,0.0,86070.0,0.00067045,afr,BS1 strong range
+17,43093997,G,A,37420,NC_000017.11:g.43093997G>A,Benign,reviewed_by_expert_panel,PASS,0.000123146,1461684.0,0.0,86206.0,0.00013243,nfe,BS1 strong range
+17,43094020,C,T,54278,NC_000017.11:g.43094020C>T,Benign,reviewed_by_expert_panel,PASS,5.06234e-05,1461774.0,0.000104355,86244.0,0.0001206,amr,BS1 strong range
+17,43094023,T,C,54274,NC_000017.11:g.43094023T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,5.33611e-05,1461738.0,0.0,86226.0,5.51e-05,nfe,BS1 supporting range
+17,43094044,C,T,41805,NC_000017.11:g.43094044C>T,Benign,reviewed_by_expert_panel,PASS,0.000680688,1461756.0,1.15939e-05,86252.0,0.0008072,nfe,BS1 strong range
+17,43094045,G,A,37416,NC_000017.11:g.43094045G>A,Benign,reviewed_by_expert_panel,PASS,0.000308541,1461718.0,0.0,86252.0,0.00036941,amr,BS1 strong range
+17,43094071,A,C,482955,NC_000017.11:g.43094071A>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.09452e-05,1461826.0,0.000185503,86252.0,0.00011549,sas,BS1 strong range
+17,43094072,C,A,37414,NC_000017.11:g.43094072C>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73632e-06,1461818.0,0.0,86252.0,3.983e-05,afr,BS1 supporting range
+17,43094075,A,G,54258,NC_000017.11:g.43094075A>G,Benign,reviewed_by_expert_panel,PASS,0.000344091,1461822.0,0.000347818,86252.0,0.0153833,mid,BA1 range
+17,43094104,T,C,54251,NC_000017.11:g.43094104T>C,Benign/Likely_benign,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,6.63562e-05,1461808.0,0.0,86252.0,0.00183148,afr,BA1 range
+17,43094113,T,C,54248,NC_000017.11:g.43094113T>C,Benign,reviewed_by_expert_panel,PASS,8.209e-06,1461810.0,5.79697e-05,86252.0,2.194e-05,sas,BS1 supporting range
+17,43094122,C,T,627698,NC_000017.11:g.43094122C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.73638e-06,1461786.0,0.0,86248.0,3.982e-05,afr,BS1 supporting range
+17,43094134,C,T,91552,NC_000017.11:g.43094134C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,8.89343e-06,1461754.0,0.0,86240.0,5.805e-05,amr,BS1 supporting range
+17,43094135,G,C,54240,NC_000017.11:g.43094135G>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.05231e-06,1461768.0,0.0,86244.0,0.00014138,mid,BS1 strong range
+17,43094198,C,G,54203,NC_000017.11:g.43094198C>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.23138e-05,1461774.0,8.11575e-05,86252.0,3.765e-05,sas,BS1 supporting range
+17,43094215,G,C,862887,NC_000017.11:g.43094215G>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.05228e-06,1461788.0,0.0,86254.0,2.004e-05,eas,BS1 supporting range
+17,43094281,T,C,54174,NC_000017.11:g.43094281T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.91539e-05,1461842.0,0.0,86254.0,6.092e-05,mid,BS1 supporting range
+17,43094288,C,T,142855,NC_000017.11:g.43094288C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.25741e-05,1461850.0,1.15937e-05,86254.0,8.861e-05,amr,BS1 supporting range
+17,43094298,A,C,41804,NC_000017.11:g.43094298A>C,Benign,reviewed_by_expert_panel,PASS,1.50495e-05,1461846.0,0.0,86254.0,0.00025237,afr,BS1 strong range
+17,43094309,T,C,37399,NC_000017.11:g.43094309T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.80465e-05,1461860.0,0.0,86254.0,2.743e-05,nfe,BS1 supporting range
+17,43094325,C,A,1172310,NC_000017.11:g.43094325C>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.36815e-06,1461826.0,0.0,86254.0,6.092e-05,mid,BS1 supporting range
+17,43094329,C,T,37398,NC_000017.11:g.43094329C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,6.84074e-06,1461830.0,0.0,86252.0,0.0001358,eas,BS1 strong range
+17,43094394,A,C,54143,NC_000017.11:g.43094394A>C,Benign/Likely_benign,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,0.000155283,1461848.0,0.0,86254.0,0.00509893,afr,BA1 range
+17,43094464,T,C,41803,NC_000017.11:g.43094464T>C,Benign,reviewed_by_expert_panel,PASS,0.0560498,1461718.0,0.0136342,86254.0,0.0622666,nfe,BA1 range
+17,43094491,A,T,441364,NC_000017.11:g.43094491A>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,5.47315e-06,1461682.0,8.11575e-05,86252.0,3.765e-05,sas,BS1 supporting range
+17,43094495,G,A,37389,NC_000017.11:g.43094495G>A,Benign,reviewed_by_expert_panel,PASS,1.64198e-05,1461648.0,0.0,86250.0,0.00037506,eas,BS1 strong range
+17,43094530,G,A,54099,NC_000017.11:g.43094530G>A,Benign,reviewed_by_expert_panel,PASS,7.52512e-05,1461770.0,0.0,86252.0,7.222e-05,nfe,BS1 supporting range
+17,43094536,C,T,55776,NC_000017.11:g.43094536C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.09454e-05,1461796.0,2.31884e-05,86250.0,4.358e-05,amr,BS1 supporting range
+17,43094537,G,A,55775,NC_000017.11:g.43094537G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.02615e-05,1461774.0,0.0,86254.0,2.374e-05,afr,BS1 supporting range
+17,43094555,C,G,801090,NC_000017.11:g.43094555C>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.43653e-05,1461856.0,0.000231873,86254.0,0.00015298,sas,BS1 strong range
+17,43094578,T,C,569329,NC_000017.11:g.43094578T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,4.10432e-06,1461876.0,5.79683e-05,86254.0,2.194e-05,sas,BS1 supporting range
+17,43094585,T,C,37709,NC_000017.11:g.43094585T>C,Benign,reviewed_by_expert_panel,PASS,3.42027e-05,1461874.0,0.0,86254.0,3.459e-05,nfe,BS1 supporting range
+17,43094647,T,C,233188,NC_000017.11:g.43094647T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.87304e-05,1461868.0,0.000486945,86252.0,0.00036954,sas,BS1 strong range
+17,43094653,G,C,570469,NC_000017.11:g.43094653G>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.29972e-05,1461858.0,0.000208686,86254.0,0.00013404,sas,BS1 strong range
+17,43094679,C,G,822538,NC_000017.11:g.43094679C>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,3.42076e-06,1461662.0,0.0,86250.0,4.907e-05,eas,BS1 supporting range
+17,43094692,G,C,55731,NC_000017.11:g.43094692G>C,Benign,reviewed_by_expert_panel,PASS,2.39528e-05,1461208.0,0.0,86228.0,0.00057851,amr,BS1 strong range
+17,43094707,C,T,55726,NC_000017.11:g.43094707C>T,Benign,reviewed_by_expert_panel,PASS,3.63112e-05,1459606.0,0.0,86150.0,0.0010491,eas,BA1 range
+17,43094708,C,T,55725,NC_000017.11:g.43094708C>T,Benign,reviewed_by_expert_panel,PASS,0.000302807,1459678.0,0.0049667,86174.0,0.0045784,sas,BA1 range
+17,43094720,C,T,55720,NC_000017.11:g.43094720C>T,Benign,reviewed_by_expert_panel,PASS,5.61852e-05,1459460.0,0.0,86140.0,0.0017065,eas,BA1 range
+17,43094727,G,C,441285,NC_000017.11:g.43094727G>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.71311e-05,1459332.0,0.000290245,86134.0,0.00020163,sas,BS1 strong range
+17,43094795,A,C,41835,NC_000017.11:g.43094795A>C,Benign,reviewed_by_expert_panel,PASS,0.000752876,1461064.0,0.0,86132.0,0.00090978,nfe,BS1 strong range
+17,43094837,C,T,55672,NC_000017.11:g.43094837C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,1.09519e-05,1460930.0,0.0,86134.0,0.00029953,afr,BS1 strong range
+17,43094839,G,A,55669,NC_000017.11:g.43094839G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,5.06624e-05,1460648.0,0.000220622,86120.0,0.00014369,sas,BS1 strong range
+17,43095855,C,A,37690,NC_000017.11:g.43095855C>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,7.25507e-05,1461048.0,0.0,86182.0,7.864e-05,nfe,BS1 supporting range
+17,43095875,T,C,37689,NC_000017.11:g.43095875T>C,Benign,reviewed_by_expert_panel,PASS,6.22595e-05,1461624.0,0.0,86212.0,6.697e-05,nfe,BS1 supporting range
+17,43095890,G,A,409315,NC_000017.11:g.43095890G>A,Uncertain_significance,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,8.89464e-06,1461554.0,0.0,86202.0,0.00019298,eas,BS1 strong range
+17,43095904,C,G,55646,NC_000017.11:g.43095904C>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,0.000119077,1461238.0,0.0,86180.0,0.00013443,nfe,BS1 strong range
+17,43097266,C,T,37684,NC_000017.11:g.43097266C>T,Benign,reviewed_by_expert_panel,PASS,7.86889e-05,1461452.0,0.000127687,86148.0,0.00102649,eas,BA1 range
+17,43097280,G,T,55635,NC_000017.11:g.43097280G>T,Benign,reviewed_by_expert_panel,PASS,0.00025732,1461218.0,1.16128e-05,86112.0,0.00804593,afr,BA1 range
+17,43099786,T,C,37661,NC_000017.11:g.43099786T>C,Benign,reviewed_by_expert_panel,PASS,0.000335903,1455778.0,0.000313451,86138.0,0.0152609,mid,BA1 range
+17,43099819,T,G,55359,NC_000017.11:g.43099819T>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,2.05262e-06,1461550.0,0.0,86254.0,2.375e-05,afr,BS1 supporting range
+17,43099856,G,T,233464,NC_000017.11:g.43099856G>T,Uncertain_significance,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,2.05314e-06,1461174.0,0.0,86252.0,6.094e-05,mid,BS1 supporting range
+17,43099865,T,G,37600,NC_000017.11:g.43099865T>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,3.83436e-05,1460478.0,0.0,86232.0,3.26e-05,nfe,BS1 supporting range
+17,43099876,T,G,37594,NC_000017.11:g.43099876T>G,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,7.54398e-06,1458116.0,0.0,86182.0,0.00013588,eas,BS1 strong range
+17,43104136,C,T,37580,NC_000017.11:g.43104136C>T,Benign,reviewed_by_expert_panel,PASS,6.97943e-05,1461438.0,6.96702e-05,86120.0,0.00013584,eas,BS1 strong range
+17,43104138,G,T,41823,NC_000017.11:g.43104138G>T,Benign,reviewed_by_expert_panel,PASS,5.81559e-05,1461588.0,0.0,86170.0,0.00018889,amr,BS1 strong range
+17,43104167,G,T,55064,NC_000017.11:g.43104167G>T,Benign,reviewed_by_expert_panel,PASS,3.83094e-05,1461782.0,0.0,86246.0,3.804e-05,nfe,BS1 supporting range
+17,43104183,C,T,55012,NC_000017.11:g.43104183C>T,Uncertain_significance,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,6.84102e-06,1461770.0,6.95652e-05,86250.0,2.995e-05,sas,BS1 supporting range
+17,43104193,T,C,54971,NC_000017.11:g.43104193T>C,Benign,reviewed_by_expert_panel,PASS,3.42095e-06,1461584.0,0.0,86250.0,3.349e-05,eas,BS1 supporting range
+17,43104249,T,C,54780,NC_000017.11:g.43104249T>C,Benign,reviewed_by_expert_panel,PASS,0.000191326,1458246.0,0.0,86020.0,0.00021489,nfe,BS1 strong range
+17,43104887,C,A,821868,NC_000017.11:g.43104887C>A,Likely_benign,"criteria_provided,_multiple_submitters,_no_conflicts",PASS,2.05262e-06,1461548.0,0.0,86254.0,2.006e-05,eas,BS1 supporting range
+17,43104939,G,A,54529,NC_000017.11:g.43104939G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,6.15887e-06,1461308.0,3.47826e-05,86250.0,2.375e-05,afr,BS1 supporting range
+17,43104953,G,C,182123,NC_000017.11:g.43104953G>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,3.42324e-06,1460606.0,0.0,86234.0,4.358e-05,amr,BS1 supporting range
+17,43106469,C,A,54431,NC_000017.11:g.43106469C>A,Benign,reviewed_by_expert_panel,PASS,8.51527e-05,1444464.0,0.0,85084.0,9.145e-05,nfe,BS1 supporting range
+17,43106475,T,C,531303,NC_000017.11:g.43106475T>C,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,8.97421e-06,1448596.0,0.000152343,85334.0,8.976e-05,sas,BS1 supporting range
+17,43106514,G,A,37421,NC_000017.11:g.43106514G>A,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,7.03987e-05,1448890.0,0.0,85544.0,0.00215045,eas,BA1 range
+17,43115727,T,G,183950,NC_000017.11:g.43115727T>G,Benign,reviewed_by_expert_panel,PASS,2.53228e-05,1461134.0,1.16104e-05,86130.0,2.083e-05,nfe,BS1 supporting range
+17,43124077,C,T,184875,NC_000017.11:g.43124077C>T,Conflicting_classifications_of_pathogenicity,"criteria_provided,_conflicting_classifications",PASS,5.47472e-06,1461262.0,0.0,86246.0,7.281e-05,amr,BS1 supporting range

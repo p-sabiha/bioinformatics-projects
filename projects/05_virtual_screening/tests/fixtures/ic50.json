@@ -1,0 +1,90 @@
+[
+  {
+    "assay_type": "B",
+    "canonical_smiles": "COc1ccc(Nc2ccnc(Nc3ccc(OCC(O)CN(C)C)cc3)n2)cc1",
+    "data_validity_comment": null,
+    "molecule_chembl_id": "CHEMBL101052",
+    "standard_relation": "=",
+    "standard_type": "IC50",
+    "standard_units": "nM",
+    "standard_value": "36000.0",
+    "target_chembl_id": "CHEMBL301"
+  },
+  {
+    "assay_type": "B",
+    "canonical_smiles": "O=C(Nc1n[nH]c2nc(-c3ccc(O)c(Br)c3)ccc12)C1CC1",
+    "data_validity_comment": null,
+    "molecule_chembl_id": "CHEMBL260416",
+    "standard_relation": "=",
+    "standard_type": "IC50",
+    "standard_units": "nM",
+    "standard_value": "2.0",
+    "target_chembl_id": "CHEMBL301"
+  },
+  {
+    "assay_type": "B",
+    "canonical_smiles": "CC(C)n1cnc2c(NCc3ccccc3)nc(NCCO)nc21",
+    "data_validity_comment": null,
+    "molecule_chembl_id": "CHEMBL86066",
+    "standard_relation": "=",
+    "standard_type": "IC50",
+    "standard_units": "nM",
+    "standard_value": "8000.0",
+    "target_chembl_id": "CHEMBL301"
+  },
+  {
+    "assay_type": "B",
+    "canonical_smiles": "CN(C)CC(O)COc1ccc(Nc2nccc(Nc3cc(Cl)ccc3Cl)n2)cc1",
+    "data_validity_comment": null,
+    "molecule_chembl_id": "CHEMBL101311",
+    "standard_relation": "=",
+    "standard_type": "IC50",
+    "standard_units": "nM",
+    "standard_value": "1000.0",
+    "target_chembl_id": "CHEMBL301"
+  },
+  {
+    "assay_type": "B",
+    "canonical_smiles": "CN(C)CC(O)COc1ccc(Nc2nccc(Nc3ccccc3)n2)cc1",
+    "data_validity_comment": null,
+    "molecule_chembl_id": "CHEMBL102047",
+    "standard_relation": "=",
+    "standard_type": "IC50",
+    "standard_units": "nM",
+    "standard_value": "34000.0",
+    "target_chembl_id": "CHEMBL301"
+  },
+  {
+    "assay_type": "B",
+    "canonical_smiles": "COc1cc2ncnc(Nc3cccc(Br)c3)c2cc1OC",
+    "data_validity_comment": "Outside typical range",
+    "molecule_chembl_id": "CHEMBL29197",
+    "standard_relation": "=",
+    "standard_type": "IC50",
+    "standard_units": "nM",
+    "standard_value": "250000.0",
+    "target_chembl_id": "CHEMBL301"
+  },
+  {
+    "assay_type": "B",
+    "canonical_smiles": "CN(C)CC(O)COc1ccc(Nc2nccc(Nc3ccccc3)n2)cc1",
+    "data_validity_comment": null,
+    "molecule_chembl_id": "CHEMBL102047",
+    "standard_relation": "=",
+    "standard_type": "IC50",
+    "standard_units": "nM",
+    "standard_value": "32000.0",
+    "target_chembl_id": "CHEMBL301"
+  },
+  {
+    "assay_type": "B",
+    "canonical_smiles": "Cl.O=C(N[C@H]1CCCNC1)c1n[nH]cc1NC(=O)c1c(F)cccc1F",
+    "data_validity_comment": null,
+    "molecule_chembl_id": "CHEMBL498659",
+    "standard_relation": "=",
+    "standard_type": "IC50",
+    "standard_units": "nM",
+    "standard_value": "44.0",
+    "target_chembl_id": "CHEMBL301"
+  }
+]

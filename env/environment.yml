@@ -1,0 +1,22 @@
+# Linux x86-64 or WSL2. Keep scientific Python packages in the separate analysis venv.
+name: portfolio-tools
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11.18
+  - nextflow=25.10.4
+  - openjdk=21.0.10
+  - graphviz=12.2.1
+  - fastqc=0.12.1
+  - fastp=0.24.3
+  - bwa=0.7.19
+  - samtools=1.22.1
+  - bcftools=1.22
+  - snpeff=5.2
+  - multiqc=1.28
+  # AutoDock Vina CLI. The bioconda autodock-vina package stops at 1.1.2.
+  - vina=1.2.7
+  - openbabel=3.2.1
+  - pymol-open-source=3.1.0

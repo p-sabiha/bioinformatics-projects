@@ -1,0 +1,5 @@
+measure,observed,baseline,reference
+ROC AUC,0.8105714285714285,0.5,Constant prediction
+Candidate fraction in first ten,1.0,0.8936170212765957,Expected at random
+Spearman rho within candidates,0.21373602690015145,0.0,Expected at random
+ROC AUC by fewer rotatable bonds (post hoc),0.8171428571428572,0.5,Constant prediction

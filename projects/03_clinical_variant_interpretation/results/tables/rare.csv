@@ -1,0 +1,3 @@
+chrom,pos,ref,alt,gene,transcript,consequence,hgvsc,hgvsp,variation_id,clinvar,review,gnomad_filter,af,ac,an,af_sas,an_sas,max_faf95,max_group_af,group,group_an,revel,lcr,segdup,rare,status,codes,points,conflict,tier
+22,16584661,G,A,POTEH-CCT8L2,,intergenic_region,n.16584661G>A,,,,,PASS,0.000100942,12.0,118880.0,0.0,3008.0,0.00018725,0.000324623,afr,36966.0,,False,True,True,Low complexity or segmental duplication,None,0,False,VUS
+22,16599732,C,T,CCT8L2-XKR3,,intergenic_region,n.16599732C>T,,,,,PASS,0.000689329,105.0,152322.0,0.0,4832.0,0.00096759,0.00117595,nfe,68030.0,,False,True,True,Low complexity or segmental duplication,None,0,False,VUS

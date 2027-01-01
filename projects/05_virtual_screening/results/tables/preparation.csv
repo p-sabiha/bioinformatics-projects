@@ -1,0 +1,237 @@
+id,group,mmff_code,mmff_status,max_iterations
+SU9,control,0,Converged,300
+CHEMBL260416,candidate,0,Converged,300
+CHEMBL84944,candidate,0,Converged,300
+CHEMBL260929,candidate,0,Converged,300
+CHEMBL101311,candidate,1,Iteration limit,300
+CHEMBL260231,candidate,0,Converged,300
+CHEMBL260163,candidate,0,Converged,300
+CHEMBL421207,candidate,0,Converged,300
+CHEMBL427909,candidate,0,Converged,300
+CHEMBL315837,candidate,0,Converged,300
+CHEMBL83980,candidate,0,Converged,300
+CHEMBL260928,candidate,0,Converged,300
+CHEMBL407981,candidate,0,Converged,300
+CHEMBL259838,candidate,0,Converged,300
+CHEMBL430507,candidate,1,Iteration limit,300
+CHEMBL100391,candidate,0,Converged,300
+CHEMBL408019,candidate,0,Converged,300
+CHEMBL260417,candidate,0,Converged,300
+CHEMBL84436,candidate,0,Converged,300
+CHEMBL318522,candidate,0,Converged,300
+CHEMBL101810,candidate,1,Iteration limit,300
+CHEMBL419534,candidate,0,Converged,300
+CHEMBL405145,candidate,0,Converged,300
+CHEMBL101119,candidate,1,Iteration limit,300
+CHEMBL405042,candidate,0,Converged,300
+CHEMBL48362,candidate,0,Converged,300
+CHEMBL1276446,candidate,0,Converged,300
+CHEMBL45477,candidate,0,Converged,300
+CHEMBL1964242,candidate,0,Converged,300
+CHEMBL1964246,candidate,0,Converged,300
+CHEMBL412097,candidate,0,Converged,300
+CHEMBL409731,candidate,0,Converged,300
+CHEMBL1964247,candidate,1,Iteration limit,300
+CHEMBL272414,candidate,0,Converged,300
+CHEMBL1964245,candidate,0,Converged,300
+CHEMBL1964244,candidate,0,Converged,300
+CHEMBL410293,candidate,0,Converged,300
+CHEMBL1794055,candidate,0,Converged,300
+CHEMBL271137,candidate,0,Converged,300
+CHEMBL269850,candidate,0,Converged,300
+CHEMBL1964243,candidate,0,Converged,300
+CHEMBL58466,candidate,0,Converged,300
+CHEMBL300767,candidate,0,Converged,300
+CHEMBL432491,candidate,0,Converged,300
+CHEMBL312273,candidate,0,Converged,300
+CHEMBL60541,candidate,0,Converged,300
+CHEMBL311992,candidate,0,Converged,300
+CHEMBL82603,candidate,0,Converged,300
+CHEMBL294884,candidate,0,Converged,300
+CHEMBL301639,candidate,0,Converged,300
+CHEMBL79364,candidate,0,Converged,300
+CHEMBL83775,candidate,0,Converged,300
+CHEMBL83443,candidate,0,Converged,300
+CHEMBL83499,candidate,0,Converged,300
+CHEMBL311464,candidate,0,Converged,300
+CHEMBL58224,candidate,0,Converged,300
+CHEMBL84347,candidate,0,Converged,300
+CHEMBL82251,candidate,0,Converged,300
+CHEMBL83369,candidate,0,Converged,300
+CHEMBL79498,candidate,0,Converged,300
+CHEMBL79356,candidate,0,Converged,300
+CHEMBL309767,candidate,0,Converged,300
+CHEMBL58139,candidate,0,Converged,300
+CHEMBL258805,candidate,0,Converged,300
+CHEMBL415471,candidate,0,Converged,300
+CHEMBL57446,candidate,0,Converged,300
+CHEMBL82767,candidate,0,Converged,300
+CHEMBL293068,candidate,0,Converged,300
+CHEMBL292864,candidate,0,Converged,300
+CHEMBL417228,candidate,0,Converged,300
+CHEMBL312018,candidate,0,Converged,300
+CHEMBL312726,candidate,0,Converged,300
+CHEMBL299032,candidate,0,Converged,300
+CHEMBL310755,candidate,0,Converged,300
+CHEMBL79848,candidate,0,Converged,300
+CHEMBL442186,candidate,0,Converged,300
+CHEMBL60990,candidate,0,Converged,300
+CHEMBL57256,candidate,0,Converged,300
+CHEMBL57639,candidate,0,Converged,300
+CHEMBL310529,candidate,0,Converged,300
+CHEMBL58483,candidate,0,Converged,300
+CHEMBL445607,candidate,0,Converged,300
+CHEMBL81196,candidate,0,Converged,300
+CHEMBL82768,candidate,0,Converged,300
+CHEMBL59110,candidate,0,Converged,300
+CHEMBL293113,candidate,0,Converged,300
+CHEMBL418203,candidate,0,Converged,300
+CHEMBL309573,candidate,0,Converged,300
+CHEMBL72548,candidate,0,Converged,300
+CHEMBL73645,candidate,0,Converged,300
+CHEMBL73189,candidate,0,Converged,300
+CHEMBL14762,candidate,0,Converged,300
+CHEMBL72461,candidate,0,Converged,300
+CHEMBL74680,candidate,0,Converged,300
+CHEMBL73243,candidate,0,Converged,300
+CHEMBL72510,candidate,0,Converged,300
+CHEMBL70824,candidate,1,Iteration limit,300
+CHEMBL72509,candidate,0,Converged,300
+CHEMBL23327,candidate,1,Iteration limit,300
+CHEMBL102926,candidate,0,Converged,300
+CHEMBL103355,candidate,0,Converged,300
+CHEMBL319831,candidate,0,Converged,300
+CHEMBL103104,candidate,0,Converged,300
+CHEMBL321517,candidate,0,Converged,300
+CHEMBL319685,candidate,0,Converged,300
+CHEMBL319903,candidate,0,Converged,300
+CHEMBL103039,candidate,1,Iteration limit,300
+CHEMBL319103,candidate,0,Converged,300
+CHEMBL103285,candidate,0,Converged,300
+CHEMBL102241,candidate,0,Converged,300
+CHEMBL418985,candidate,0,Converged,300
+CHEMBL103382,candidate,0,Converged,300
+CHEMBL103115,candidate,0,Converged,300
+CHEMBL421578,candidate,0,Converged,300
+CHEMBL329040,candidate,0,Converged,300
+CHEMBL317703,candidate,0,Converged,300
+CHEMBL340259,candidate,1,Iteration limit,300
+CHEMBL101801,candidate,0,Converged,300
+CHEMBL322568,candidate,0,Converged,300
+CHEMBL318999,candidate,0,Converged,300
+CHEMBL107530,candidate,0,Converged,300
+CHEMBL102636,candidate,0,Converged,300
+CHEMBL289422,candidate,0,Converged,300
+CHEMBL1234085,candidate,0,Converged,300
+CHEMBL270132,candidate,0,Converged,300
+CHEMBL429142,candidate,0,Converged,300
+CHEMBL1964248,candidate,0,Converged,300
+CHEMBL1964251,candidate,1,Iteration limit,300
+CHEMBL445945,candidate,0,Converged,300
+CHEMBL1964260,candidate,0,Converged,300
+CHEMBL1964258,candidate,0,Converged,300
+CHEMBL408210,candidate,0,Converged,300
+CHEMBL1964259,candidate,0,Converged,300
+CHEMBL1234087,candidate,0,Converged,300
+CHEMBL1234088,candidate,0,Converged,300
+CHEMBL1964256,candidate,0,Converged,300
+CHEMBL1234089,candidate,0,Converged,300
+CHEMBL235849,candidate,0,Converged,300
+CHEMBL1964257,candidate,0,Converged,300
+CHEMBL1964253,candidate,0,Converged,300
+CHEMBL269883,candidate,0,Converged,300
+CHEMBL391229,candidate,0,Converged,300
+CHEMBL272668,candidate,0,Converged,300
+CHEMBL411887,candidate,0,Converged,300
+CHEMBL1964255,candidate,0,Converged,300
+CHEMBL360573,candidate,1,Iteration limit,300
+CHEMBL367150,candidate,0,Converged,300
+CHEMBL181293,candidate,1,Iteration limit,300
+CHEMBL180814,candidate,1,Iteration limit,300
+CHEMBL361348,candidate,1,Iteration limit,300
+CHEMBL178179,candidate,1,Iteration limit,300
+CHEMBL361196,candidate,0,Converged,300
+CHEMBL182419,candidate,0,Converged,300
+CHEMBL189136,candidate,0,Converged,300
+CHEMBL365209,candidate,0,Converged,300
+CHEMBL188673,candidate,0,Converged,300
+CHEMBL189350,candidate,0,Converged,300
+CHEMBL183941,candidate,0,Converged,300
+CHEMBL365608,candidate,1,Iteration limit,300
+CHEMBL364172,candidate,0,Converged,300
+CHEMBL189440,candidate,0,Converged,300
+CHEMBL189607,candidate,0,Converged,300
+CHEMBL184115,candidate,0,Converged,300
+CHEMBL185854,candidate,0,Converged,300
+CHEMBL360596,candidate,0,Converged,300
+CHEMBL363069,candidate,0,Converged,300
+CHEMBL364631,candidate,0,Converged,300
+CHEMBL188392,candidate,0,Converged,300
+CHEMBL186952,candidate,0,Converged,300
+CHEMBL186800,candidate,0,Converged,300
+CHEMBL189657,candidate,0,Converged,300
+CHEMBL191845,candidate,0,Converged,300
+CHEMBL193456,candidate,0,Converged,300
+CHEMBL193643,candidate,0,Converged,300
+CHEMBL2113092,candidate,0,Converged,300
+CHEMBL382607,candidate,0,Converged,300
+CHEMBL206659,candidate,0,Converged,300
+CHEMBL202695,candidate,0,Converged,300
+CHEMBL380331,candidate,0,Converged,300
+CHEMBL203571,candidate,0,Converged,300
+CHEMBL203569,candidate,0,Converged,300
+CHEMBL203407,candidate,0,Converged,300
+CHEMBL212049,candidate,0,Converged,300
+CHEMBL424696,candidate,0,Converged,300
+CHEMBL191003,candidate,0,Converged,300
+CHEMBL378248,candidate,0,Converged,300
+CHEMBL209280,candidate,0,Converged,300
+CHEMBL379495,candidate,0,Converged,300
+CHEMBL336242,candidate,1,Iteration limit,300
+CHEMBL141247,candidate,0,Converged,300
+CHEMBL215803,candidate,0,Converged,300
+CHEMBL402548,candidate,0,Converged,300
+CHEMBL392776,candidate,0,Converged,300
+CHEMBL392775,candidate,0,Converged,300
+CHEMBL232749,candidate,0,Converged,300
+CHEMBL233149,candidate,0,Converged,300
+CHEMBL231950,candidate,0,Converged,300
+CHEMBL396614,candidate,0,Converged,300
+CHEMBL233970,candidate,0,Converged,300
+CHEMBL233554,candidate,1,Iteration limit,300
+CHEMBL233553,candidate,0,Converged,300
+CHEMBL248370,candidate,0,Converged,300
+CHEMBL245535,candidate,0,Converged,300
+CHEMBL245336,candidate,1,Iteration limit,300
+CHEMBL392615,candidate,0,Converged,300
+CHEMBL392614,candidate,0,Converged,300
+CHEMBL397531,candidate,0,Converged,300
+CHEMBL254269,candidate,1,Iteration limit,300
+CHEMBL254171,candidate,0,Converged,300
+CHEMBL402759,candidate,1,Iteration limit,300
+CHEMBL254979,candidate,1,Iteration limit,300
+CHEMBL101052,decoy,0,Converged,300
+CHEMBL100675,decoy,0,Converged,300
+CHEMBL100811,decoy,1,Iteration limit,300
+CHEMBL328623,decoy,0,Converged,300
+CHEMBL99687,decoy,0,Converged,300
+CHEMBL101868,decoy,1,Iteration limit,300
+CHEMBL322640,decoy,0,Converged,300
+CHEMBL99647,decoy,0,Converged,300
+CHEMBL100664,decoy,1,Iteration limit,300
+CHEMBL430854,decoy,0,Converged,300
+CHEMBL101557,decoy,0,Converged,300
+CHEMBL102047,decoy,1,Iteration limit,300
+CHEMBL317281,decoy,0,Converged,300
+CHEMBL418793,decoy,1,Iteration limit,300
+CHEMBL100945,decoy,1,Iteration limit,300
+CHEMBL99699,decoy,1,Iteration limit,300
+CHEMBL101558,decoy,1,Iteration limit,300
+CHEMBL316887,decoy,1,Iteration limit,300
+CHEMBL323015,decoy,1,Iteration limit,300
+CHEMBL102622,decoy,0,Converged,300
+CHEMBL319709,decoy,0,Converged,300
+CHEMBL269881,decoy,0,Converged,300
+CHEMBL405551,decoy,0,Converged,300
+CHEMBL206109,decoy,0,Converged,300
+CHEMBL203006,decoy,0,Converged,300
